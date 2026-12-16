@@ -7255,5 +7255,3249 @@ export const roster2021 = [
         "ca": 73
       }
     ]
+  },
+  {
+    "id": "g0",
+    "name": "拜仁慕尼黑",
+    "coach": "弗里克（纳格尔斯曼已确定接任）",
+    "cash": 145000000,
+    "budget": 75000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-manuel-neuer",
+        "english": "Manuel Neuer",
+        "name": "诺伊尔",
+        "position": "GK",
+        "age": 35,
+        "ca": 94
+      },
+      {
+        "id": "real-alexander-nubel",
+        "english": "Alexander Nubel",
+        "name": "努贝尔",
+        "position": "GK",
+        "age": 24,
+        "ca": 76
+      },
+      {
+        "id": "real-benjamin-pavard",
+        "english": "Benjamin Pavard",
+        "name": "帕瓦尔",
+        "position": "RB",
+        "age": 25,
+        "ca": 84
+      },
+      {
+        "id": "real-bouna-sarr",
+        "english": "Bouna Sarr",
+        "name": "布纳·萨尔",
+        "position": "RB",
+        "age": 29,
+        "ca": 74
+      },
+      {
+        "id": "real-niklas-sule",
+        "english": "Niklas Sule",
+        "name": "聚勒",
+        "position": "CB",
+        "age": 25,
+        "ca": 84
+      },
+      {
+        "id": "real-jerome-boateng",
+        "english": "Jerome Boateng",
+        "name": "博阿滕",
+        "position": "CB",
+        "age": 32,
+        "ca": 84
+      },
+      {
+        "id": "real-david-alaba",
+        "english": "David Alaba",
+        "name": "阿拉巴",
+        "position": "CB",
+        "age": 28,
+        "ca": 89
+      },
+      {
+        "id": "real-lucas-hernandez",
+        "english": "Lucas Hernandez",
+        "name": "卢卡斯·埃尔南德斯",
+        "position": "CB",
+        "age": 25,
+        "ca": 85
+      },
+      {
+        "id": "real-alphonso-davies",
+        "english": "Alphonso Davies",
+        "name": "阿方索·戴维斯",
+        "position": "LB",
+        "age": 20,
+        "ca": 86
+      },
+      {
+        "id": "real-joshua-kimmich",
+        "english": "Joshua Kimmich",
+        "name": "基米希",
+        "position": "DM",
+        "age": 26,
+        "ca": 92
+      },
+      {
+        "id": "real-leon-goretzka",
+        "english": "Leon Goretzka",
+        "name": "格雷茨卡",
+        "position": "CM",
+        "age": 26,
+        "ca": 88
+      },
+      {
+        "id": "real-corentin-tolisso",
+        "english": "Corentin Tolisso",
+        "name": "托利索",
+        "position": "CM",
+        "age": 26,
+        "ca": 81
+      },
+      {
+        "id": "real-marc-roca",
+        "english": "Marc Roca",
+        "name": "马克·罗卡",
+        "position": "DM",
+        "age": 24,
+        "ca": 76
+      },
+      {
+        "id": "real-javi-martinez",
+        "english": "Javi Martinez",
+        "name": "哈维·马丁内斯",
+        "position": "DM",
+        "age": 32,
+        "ca": 80
+      },
+      {
+        "id": "real-thomas-muller",
+        "english": "Thomas Muller",
+        "name": "托马斯·穆勒",
+        "position": "AM",
+        "age": 31,
+        "ca": 91
+      },
+      {
+        "id": "real-jamal-musiala",
+        "english": "Jamal Musiala",
+        "name": "穆西亚拉",
+        "position": "AM",
+        "age": 18,
+        "ca": 76
+      },
+      {
+        "id": "real-kingsley-coman",
+        "english": "Kingsley Coman",
+        "name": "科曼",
+        "position": "LW",
+        "age": 24,
+        "ca": 86
+      },
+      {
+        "id": "real-leroy-sane",
+        "english": "Leroy Sane",
+        "name": "萨内",
+        "position": "LW",
+        "age": 25,
+        "ca": 86
+      },
+      {
+        "id": "real-serge-gnabry",
+        "english": "Serge Gnabry",
+        "name": "格纳布里",
+        "position": "RW",
+        "age": 25,
+        "ca": 88
+      },
+      {
+        "id": "real-douglas-costa",
+        "english": "Douglas Costa",
+        "name": "道格拉斯·科斯塔",
+        "position": "RW",
+        "age": 30,
+        "ca": 79
+      },
+      {
+        "id": "real-robert-lewandowski",
+        "english": "Robert Lewandowski",
+        "name": "莱万多夫斯基",
+        "position": "ST",
+        "age": 32,
+        "ca": 96
+      },
+      {
+        "id": "real-eric-maxim-choupo-moting",
+        "english": "Eric Maxim Choupo-Moting",
+        "name": "舒波-莫廷",
+        "position": "ST",
+        "age": 32,
+        "ca": 77
+      }
+    ]
+  },
+  {
+    "id": "g1",
+    "name": "多特蒙德",
+    "coach": "泰尔齐奇（罗泽已确定接任）",
+    "cash": 95000000,
+    "budget": 45000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-roman-burki",
+        "english": "Roman Burki",
+        "name": "比尔基",
+        "position": "GK",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-marwin-hitz",
+        "english": "Marwin Hitz",
+        "name": "希茨",
+        "position": "GK",
+        "age": 33,
+        "ca": 77
+      },
+      {
+        "id": "real-luca-unbehaun",
+        "english": "Luca Unbehaun",
+        "name": "翁贝豪恩",
+        "position": "GK",
+        "age": 20,
+        "ca": 65
+      },
+      {
+        "id": "real-mats-hummels",
+        "english": "Mats Hummels",
+        "name": "胡梅尔斯",
+        "position": "CB",
+        "age": 32,
+        "ca": 88
+      },
+      {
+        "id": "real-manuel-akanji",
+        "english": "Manuel Akanji",
+        "name": "阿坎吉",
+        "position": "CB",
+        "age": 25,
+        "ca": 82
+      },
+      {
+        "id": "real-dan-axel-zagadou",
+        "english": "Dan-Axel Zagadou",
+        "name": "扎加杜",
+        "position": "CB",
+        "age": 21,
+        "ca": 76
+      },
+      {
+        "id": "real-emre-can",
+        "english": "Emre Can",
+        "name": "埃姆雷·詹",
+        "position": "DM",
+        "age": 27,
+        "ca": 84
+      },
+      {
+        "id": "real-thomas-meunier",
+        "english": "Thomas Meunier",
+        "name": "默尼耶",
+        "position": "RB",
+        "age": 29,
+        "ca": 79
+      },
+      {
+        "id": "real-lukasz-piszczek",
+        "english": "Lukasz Piszczek",
+        "name": "皮什切克",
+        "position": "RB",
+        "age": 35,
+        "ca": 77
+      },
+      {
+        "id": "real-mateu-morey",
+        "english": "Mateu Morey",
+        "name": "莫雷",
+        "position": "RB",
+        "age": 21,
+        "ca": 73
+      },
+      {
+        "id": "real-raphael-guerreiro",
+        "english": "Raphael Guerreiro",
+        "name": "格雷罗",
+        "position": "LB",
+        "age": 27,
+        "ca": 85
+      },
+      {
+        "id": "real-nico-schulz",
+        "english": "Nico Schulz",
+        "name": "舒尔茨",
+        "position": "LB",
+        "age": 28,
+        "ca": 76
+      },
+      {
+        "id": "real-axel-witsel",
+        "english": "Axel Witsel",
+        "name": "维特塞尔",
+        "position": "DM",
+        "age": 32,
+        "ca": 84
+      },
+      {
+        "id": "real-thomas-delaney",
+        "english": "Thomas Delaney",
+        "name": "德莱尼",
+        "position": "CM",
+        "age": 29,
+        "ca": 81
+      },
+      {
+        "id": "real-mahmoud-dahoud",
+        "english": "Mahmoud Dahoud",
+        "name": "达胡德",
+        "position": "CM",
+        "age": 25,
+        "ca": 80
+      },
+      {
+        "id": "real-jude-bellingham",
+        "english": "Jude Bellingham",
+        "name": "贝林厄姆",
+        "position": "CM",
+        "age": 17,
+        "ca": 81
+      },
+      {
+        "id": "real-julian-brandt",
+        "english": "Julian Brandt",
+        "name": "布兰特",
+        "position": "AM",
+        "age": 25,
+        "ca": 83
+      },
+      {
+        "id": "real-marco-reus",
+        "english": "Marco Reus",
+        "name": "罗伊斯",
+        "position": "AM",
+        "age": 32,
+        "ca": 87
+      },
+      {
+        "id": "real-giovanni-reyna",
+        "english": "Giovanni Reyna",
+        "name": "雷纳",
+        "position": "AM",
+        "age": 18,
+        "ca": 78
+      },
+      {
+        "id": "real-jadon-sancho",
+        "english": "Jadon Sancho",
+        "name": "桑乔",
+        "position": "RW",
+        "age": 21,
+        "ca": 89
+      },
+      {
+        "id": "real-thorgan-hazard",
+        "english": "Thorgan Hazard",
+        "name": "索尔根·阿扎尔",
+        "position": "LW",
+        "age": 28,
+        "ca": 82
+      },
+      {
+        "id": "real-erling-haaland",
+        "english": "Erling Haaland",
+        "name": "哈兰德",
+        "position": "ST",
+        "age": 20,
+        "ca": 92
+      },
+      {
+        "id": "real-youssoufa-moukoko",
+        "english": "Youssoufa Moukoko",
+        "name": "穆科科",
+        "position": "ST",
+        "age": 16,
+        "ca": 69
+      },
+      {
+        "id": "real-reinier-jesus",
+        "english": "Reinier Jesus",
+        "name": "雷尼尔",
+        "position": "AM",
+        "age": 19,
+        "ca": 71
+      }
+    ]
+  },
+  {
+    "id": "g2",
+    "name": "RB莱比锡",
+    "coach": "纳格尔斯曼（马希已确定接任）",
+    "cash": 85000000,
+    "budget": 45000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-peter-gulacsi",
+        "english": "Peter Gulacsi",
+        "name": "古拉西",
+        "position": "GK",
+        "age": 31,
+        "ca": 86
+      },
+      {
+        "id": "real-josep-martinez",
+        "english": "Josep Martinez",
+        "name": "何塞普·马丁内斯",
+        "position": "GK",
+        "age": 23,
+        "ca": 71
+      },
+      {
+        "id": "real-dayot-upamecano",
+        "english": "Dayot Upamecano",
+        "name": "于帕梅卡诺",
+        "position": "CB",
+        "age": 22,
+        "ca": 85
+      },
+      {
+        "id": "real-ibrahima-konate",
+        "english": "Ibrahima Konate",
+        "name": "科纳特",
+        "position": "CB",
+        "age": 22,
+        "ca": 81
+      },
+      {
+        "id": "real-willi-orban",
+        "english": "Willi Orban",
+        "name": "奥尔班",
+        "position": "CB",
+        "age": 28,
+        "ca": 82
+      },
+      {
+        "id": "real-lukas-klostermann",
+        "english": "Lukas Klostermann",
+        "name": "克洛斯特曼",
+        "position": "CB",
+        "age": 24,
+        "ca": 83
+      },
+      {
+        "id": "real-marcel-halstenberg",
+        "english": "Marcel Halstenberg",
+        "name": "哈尔斯滕贝格",
+        "position": "LB",
+        "age": 29,
+        "ca": 80
+      },
+      {
+        "id": "real-nordi-mukiele",
+        "english": "Nordi Mukiele",
+        "name": "穆基莱",
+        "position": "RB",
+        "age": 23,
+        "ca": 81
+      },
+      {
+        "id": "real-angelino",
+        "english": "Angelino",
+        "name": "安赫利尼奥",
+        "position": "LB",
+        "age": 24,
+        "ca": 85
+      },
+      {
+        "id": "real-benjamin-henrichs",
+        "english": "Benjamin Henrichs",
+        "name": "亨里希斯",
+        "position": "RB",
+        "age": 24,
+        "ca": 77
+      },
+      {
+        "id": "real-tyler-adams",
+        "english": "Tyler Adams",
+        "name": "泰勒·亚当斯",
+        "position": "DM",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-konrad-laimer",
+        "english": "Konrad Laimer",
+        "name": "莱默尔",
+        "position": "CM",
+        "age": 24,
+        "ca": 82
+      },
+      {
+        "id": "real-amadou-haidara",
+        "english": "Amadou Haidara",
+        "name": "海达拉",
+        "position": "CM",
+        "age": 23,
+        "ca": 81
+      },
+      {
+        "id": "real-kevin-kampl",
+        "english": "Kevin Kampl",
+        "name": "坎普尔",
+        "position": "CM",
+        "age": 30,
+        "ca": 82
+      },
+      {
+        "id": "real-marcel-sabitzer",
+        "english": "Marcel Sabitzer",
+        "name": "萨比策",
+        "position": "CM",
+        "age": 27,
+        "ca": 87
+      },
+      {
+        "id": "real-dani-olmo",
+        "english": "Dani Olmo",
+        "name": "奥尔莫",
+        "position": "AM",
+        "age": 23,
+        "ca": 85
+      },
+      {
+        "id": "real-christopher-nkunku",
+        "english": "Christopher Nkunku",
+        "name": "恩昆库",
+        "position": "AM",
+        "age": 23,
+        "ca": 84
+      },
+      {
+        "id": "real-emil-forsberg",
+        "english": "Emil Forsberg",
+        "name": "福斯贝里",
+        "position": "AM",
+        "age": 29,
+        "ca": 84
+      },
+      {
+        "id": "real-justin-kluivert",
+        "english": "Justin Kluivert",
+        "name": "尤斯廷·克鲁伊维特",
+        "position": "LW",
+        "age": 22,
+        "ca": 76
+      },
+      {
+        "id": "real-dominik-szoboszlai",
+        "english": "Dominik Szoboszlai",
+        "name": "索博斯洛伊",
+        "position": "AM",
+        "age": 20,
+        "ca": 80
+      },
+      {
+        "id": "real-yussuf-poulsen",
+        "english": "Yussuf Poulsen",
+        "name": "波尔森",
+        "position": "ST",
+        "age": 26,
+        "ca": 81
+      },
+      {
+        "id": "real-alexander-sorloth",
+        "english": "Alexander Sorloth",
+        "name": "瑟尔洛特",
+        "position": "ST",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-hwang-hee-chan",
+        "english": "Hwang Hee-chan",
+        "name": "黄喜灿",
+        "position": "ST",
+        "age": 25,
+        "ca": 77
+      }
+    ]
+  },
+  {
+    "id": "g3",
+    "name": "沃尔夫斯堡",
+    "coach": "格拉斯纳（即将离任）",
+    "cash": 65000000,
+    "budget": 32000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-koen-casteels",
+        "english": "Koen Casteels",
+        "name": "卡斯特尔斯",
+        "position": "GK",
+        "age": 28,
+        "ca": 84
+      },
+      {
+        "id": "real-pavao-pervan",
+        "english": "Pavao Pervan",
+        "name": "佩尔万",
+        "position": "GK",
+        "age": 33,
+        "ca": 72
+      },
+      {
+        "id": "real-maxence-lacroix",
+        "english": "Maxence Lacroix",
+        "name": "拉克鲁瓦",
+        "position": "CB",
+        "age": 21,
+        "ca": 80
+      },
+      {
+        "id": "real-john-anthony-brooks",
+        "english": "John Anthony Brooks",
+        "name": "布鲁克斯",
+        "position": "CB",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-marin-pongracic",
+        "english": "Marin Pongracic",
+        "name": "庞格拉契奇",
+        "position": "CB",
+        "age": 23,
+        "ca": 75
+      },
+      {
+        "id": "real-tim-siersleben",
+        "english": "Tim Siersleben",
+        "name": "西尔斯莱本",
+        "position": "CB",
+        "age": 21,
+        "ca": 67
+      },
+      {
+        "id": "real-kevin-mbabu",
+        "english": "Kevin Mbabu",
+        "name": "姆巴布",
+        "position": "RB",
+        "age": 26,
+        "ca": 80
+      },
+      {
+        "id": "real-ridle-baku",
+        "english": "Ridle Baku",
+        "name": "巴库",
+        "position": "RB",
+        "age": 23,
+        "ca": 81
+      },
+      {
+        "id": "real-paulo-otavio",
+        "english": "Paulo Otavio",
+        "name": "保罗·奥塔维奥",
+        "position": "LB",
+        "age": 26,
+        "ca": 78
+      },
+      {
+        "id": "real-jerome-roussillon",
+        "english": "Jerome Roussillon",
+        "name": "鲁西永",
+        "position": "LB",
+        "age": 28,
+        "ca": 77
+      },
+      {
+        "id": "real-maximilian-arnold",
+        "english": "Maximilian Arnold",
+        "name": "阿诺德",
+        "position": "CM",
+        "age": 27,
+        "ca": 84
+      },
+      {
+        "id": "real-xaver-schlager",
+        "english": "Xaver Schlager",
+        "name": "施拉格尔",
+        "position": "CM",
+        "age": 23,
+        "ca": 82
+      },
+      {
+        "id": "real-josuha-guilavogui",
+        "english": "Josuha Guilavogui",
+        "name": "吉拉沃吉",
+        "position": "DM",
+        "age": 30,
+        "ca": 78
+      },
+      {
+        "id": "real-yannick-gerhardt",
+        "english": "Yannick Gerhardt",
+        "name": "格哈特",
+        "position": "CM",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-admir-mehmedi",
+        "english": "Admir Mehmedi",
+        "name": "迈赫迈迪",
+        "position": "AM",
+        "age": 30,
+        "ca": 75
+      },
+      {
+        "id": "real-maximilian-philipp",
+        "english": "Maximilian Philipp",
+        "name": "菲利普",
+        "position": "AM",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-josip-brekalo",
+        "english": "Josip Brekalo",
+        "name": "布雷卡洛",
+        "position": "LW",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-renato-steffen",
+        "english": "Renato Steffen",
+        "name": "雷纳托·斯特芬",
+        "position": "RW",
+        "age": 29,
+        "ca": 78
+      },
+      {
+        "id": "real-joao-victor",
+        "english": "Joao Victor",
+        "name": "若昂·维克托",
+        "position": "LW",
+        "age": 27,
+        "ca": 75
+      },
+      {
+        "id": "real-wout-weghorst",
+        "english": "Wout Weghorst",
+        "name": "韦格霍斯特",
+        "position": "ST",
+        "age": 28,
+        "ca": 85
+      },
+      {
+        "id": "real-bartosz-bialek",
+        "english": "Bartosz Bialek",
+        "name": "比亚莱克",
+        "position": "ST",
+        "age": 19,
+        "ca": 69
+      }
+    ]
+  },
+  {
+    "id": "g4",
+    "name": "法兰克福",
+    "coach": "许特尔（即将离任）",
+    "cash": 65000000,
+    "budget": 30000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-kevin-trapp",
+        "english": "Kevin Trapp",
+        "name": "特拉普",
+        "position": "GK",
+        "age": 30,
+        "ca": 84
+      },
+      {
+        "id": "real-markus-schubert",
+        "english": "Markus Schubert",
+        "name": "舒伯特",
+        "position": "GK",
+        "age": 22,
+        "ca": 70
+      },
+      {
+        "id": "real-evan-ndicka",
+        "english": "Evan Ndicka",
+        "name": "恩迪卡",
+        "position": "CB",
+        "age": 21,
+        "ca": 81
+      },
+      {
+        "id": "real-martin-hinteregger",
+        "english": "Martin Hinteregger",
+        "name": "欣特雷格",
+        "position": "CB",
+        "age": 28,
+        "ca": 83
+      },
+      {
+        "id": "real-tuta",
+        "english": "Tuta",
+        "name": "图塔",
+        "position": "CB",
+        "age": 21,
+        "ca": 76
+      },
+      {
+        "id": "real-makoto-hasebe",
+        "english": "Makoto Hasebe",
+        "name": "长谷部诚",
+        "position": "DM",
+        "age": 37,
+        "ca": 78
+      },
+      {
+        "id": "real-stefan-ilsanker",
+        "english": "Stefan Ilsanker",
+        "name": "伊尔桑克",
+        "position": "DM",
+        "age": 32,
+        "ca": 76
+      },
+      {
+        "id": "real-almamy-toure",
+        "english": "Almamy Toure",
+        "name": "阿尔马米·图雷",
+        "position": "RB",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-erik-durm",
+        "english": "Erik Durm",
+        "name": "杜尔姆",
+        "position": "RB",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-timothy-chandler",
+        "english": "Timothy Chandler",
+        "name": "钱德勒",
+        "position": "RB",
+        "age": 31,
+        "ca": 74
+      },
+      {
+        "id": "real-filip-kostic",
+        "english": "Filip Kostic",
+        "name": "科斯蒂奇",
+        "position": "LW",
+        "age": 28,
+        "ca": 87
+      },
+      {
+        "id": "real-sebastian-rode",
+        "english": "Sebastian Rode",
+        "name": "罗德",
+        "position": "CM",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-djibril-sow",
+        "english": "Djibril Sow",
+        "name": "索乌",
+        "position": "CM",
+        "age": 24,
+        "ca": 80
+      },
+      {
+        "id": "real-daichi-kamada",
+        "english": "Daichi Kamada",
+        "name": "镰田大地",
+        "position": "AM",
+        "age": 24,
+        "ca": 83
+      },
+      {
+        "id": "real-aymen-barkok",
+        "english": "Aymen Barkok",
+        "name": "巴尔科克",
+        "position": "AM",
+        "age": 23,
+        "ca": 75
+      },
+      {
+        "id": "real-steven-zuber",
+        "english": "Steven Zuber",
+        "name": "祖贝尔",
+        "position": "LW",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-ajdin-hrustic",
+        "english": "Ajdin Hrustic",
+        "name": "赫鲁斯蒂奇",
+        "position": "CM",
+        "age": 24,
+        "ca": 73
+      },
+      {
+        "id": "real-andre-silva",
+        "english": "Andre Silva",
+        "name": "安德烈·席尔瓦",
+        "position": "ST",
+        "age": 25,
+        "ca": 87
+      },
+      {
+        "id": "real-ragnar-ache",
+        "english": "Ragnar Ache",
+        "name": "阿赫",
+        "position": "ST",
+        "age": 22,
+        "ca": 69
+      }
+    ]
+  },
+  {
+    "id": "g5",
+    "name": "勒沃库森",
+    "coach": "沃尔夫（临时主帅，塞瓦内已确定接任）",
+    "cash": 75000000,
+    "budget": 38000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-lukas-hradecky",
+        "english": "Lukas Hradecky",
+        "name": "赫拉德茨基",
+        "position": "GK",
+        "age": 31,
+        "ca": 83
+      },
+      {
+        "id": "real-lennart-grill",
+        "english": "Lennart Grill",
+        "name": "格里尔",
+        "position": "GK",
+        "age": 22,
+        "ca": 70
+      },
+      {
+        "id": "real-niklas-lomb",
+        "english": "Niklas Lomb",
+        "name": "隆布",
+        "position": "GK",
+        "age": 27,
+        "ca": 68
+      },
+      {
+        "id": "real-jonathan-tah",
+        "english": "Jonathan Tah",
+        "name": "若纳坦·塔",
+        "position": "CB",
+        "age": 25,
+        "ca": 82
+      },
+      {
+        "id": "real-edmond-tapsoba",
+        "english": "Edmond Tapsoba",
+        "name": "塔普索巴",
+        "position": "CB",
+        "age": 22,
+        "ca": 83
+      },
+      {
+        "id": "real-sven-bender",
+        "english": "Sven Bender",
+        "name": "斯文·本德",
+        "position": "CB",
+        "age": 32,
+        "ca": 81
+      },
+      {
+        "id": "real-aleksandar-dragovic",
+        "english": "Aleksandar Dragovic",
+        "name": "德拉戈维奇",
+        "position": "CB",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-tin-jedvaj",
+        "english": "Tin Jedvaj",
+        "name": "耶德瓦伊",
+        "position": "CB",
+        "age": 25,
+        "ca": 75
+      },
+      {
+        "id": "real-lars-bender",
+        "english": "Lars Bender",
+        "name": "拉斯·本德",
+        "position": "RB",
+        "age": 32,
+        "ca": 80
+      },
+      {
+        "id": "real-mitchell-weiser",
+        "english": "Mitchell Weiser",
+        "name": "魏泽",
+        "position": "RB",
+        "age": 27,
+        "ca": 75
+      },
+      {
+        "id": "real-jeremie-frimpong",
+        "english": "Jeremie Frimpong",
+        "name": "弗林蓬",
+        "position": "RB",
+        "age": 20,
+        "ca": 75
+      },
+      {
+        "id": "real-wendell",
+        "english": "Wendell",
+        "name": "文德尔",
+        "position": "LB",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-daley-sinkgraven",
+        "english": "Daley Sinkgraven",
+        "name": "辛克赫拉芬",
+        "position": "LB",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-charles-aranguiz",
+        "english": "Charles Aranguiz",
+        "name": "阿兰吉斯",
+        "position": "DM",
+        "age": 32,
+        "ca": 83
+      },
+      {
+        "id": "real-julian-baumgartlinger",
+        "english": "Julian Baumgartlinger",
+        "name": "鲍姆加特林格",
+        "position": "DM",
+        "age": 33,
+        "ca": 79
+      },
+      {
+        "id": "real-kerem-demirbay",
+        "english": "Kerem Demirbay",
+        "name": "德米尔拜",
+        "position": "CM",
+        "age": 27,
+        "ca": 81
+      },
+      {
+        "id": "real-nadiem-amiri",
+        "english": "Nadiem Amiri",
+        "name": "阿米里",
+        "position": "AM",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-florian-wirtz",
+        "english": "Florian Wirtz",
+        "name": "维尔茨",
+        "position": "AM",
+        "age": 18,
+        "ca": 80
+      },
+      {
+        "id": "real-exequiel-palacios",
+        "english": "Exequiel Palacios",
+        "name": "帕拉西奥斯",
+        "position": "CM",
+        "age": 22,
+        "ca": 78
+      },
+      {
+        "id": "real-moussa-diaby",
+        "english": "Moussa Diaby",
+        "name": "穆萨·迪亚比",
+        "position": "LW",
+        "age": 21,
+        "ca": 83
+      },
+      {
+        "id": "real-leon-bailey",
+        "english": "Leon Bailey",
+        "name": "利昂·贝利",
+        "position": "RW",
+        "age": 23,
+        "ca": 84
+      },
+      {
+        "id": "real-karim-bellarabi",
+        "english": "Karim Bellarabi",
+        "name": "贝拉拉比",
+        "position": "RW",
+        "age": 31,
+        "ca": 79
+      },
+      {
+        "id": "real-patrik-schick",
+        "english": "Patrik Schick",
+        "name": "希克",
+        "position": "ST",
+        "age": 25,
+        "ca": 84
+      },
+      {
+        "id": "real-lucas-alario",
+        "english": "Lucas Alario",
+        "name": "阿拉里奥",
+        "position": "ST",
+        "age": 28,
+        "ca": 81
+      }
+    ]
+  },
+  {
+    "id": "g6",
+    "name": "柏林联合",
+    "coach": "乌尔斯·费舍尔",
+    "cash": 38000000,
+    "budget": 16000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-andreas-luthe",
+        "english": "Andreas Luthe",
+        "name": "卢特",
+        "position": "GK",
+        "age": 34,
+        "ca": 76
+      },
+      {
+        "id": "real-loris-karius",
+        "english": "Loris Karius",
+        "name": "卡里乌斯",
+        "position": "GK",
+        "age": 27,
+        "ca": 75
+      },
+      {
+        "id": "real-robin-knoche",
+        "english": "Robin Knoche",
+        "name": "克诺赫",
+        "position": "CB",
+        "age": 29,
+        "ca": 79
+      },
+      {
+        "id": "real-marvin-friedrich",
+        "english": "Marvin Friedrich",
+        "name": "弗里德里希",
+        "position": "CB",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-florian-hubner",
+        "english": "Florian Hubner",
+        "name": "许布纳",
+        "position": "CB",
+        "age": 30,
+        "ca": 72
+      },
+      {
+        "id": "real-nico-schlotterbeck",
+        "english": "Nico Schlotterbeck",
+        "name": "尼科·施洛特贝克",
+        "position": "CB",
+        "age": 21,
+        "ca": 77
+      },
+      {
+        "id": "real-christopher-trimmel",
+        "english": "Christopher Trimmel",
+        "name": "特里梅尔",
+        "position": "RB",
+        "age": 34,
+        "ca": 77
+      },
+      {
+        "id": "real-julian-ryerson",
+        "english": "Julian Ryerson",
+        "name": "瑞尔森",
+        "position": "RB",
+        "age": 23,
+        "ca": 73
+      },
+      {
+        "id": "real-niko-giesselmann",
+        "english": "Niko Giesselmann",
+        "name": "吉塞尔曼",
+        "position": "LB",
+        "age": 29,
+        "ca": 73
+      },
+      {
+        "id": "real-christopher-lenz",
+        "english": "Christopher Lenz",
+        "name": "伦茨",
+        "position": "LB",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-robert-andrich",
+        "english": "Robert Andrich",
+        "name": "安德里希",
+        "position": "CM",
+        "age": 26,
+        "ca": 80
+      },
+      {
+        "id": "real-grischa-promel",
+        "english": "Grischa Promel",
+        "name": "普罗梅尔",
+        "position": "CM",
+        "age": 26,
+        "ca": 78
+      },
+      {
+        "id": "real-christian-gentner",
+        "english": "Christian Gentner",
+        "name": "根特纳",
+        "position": "CM",
+        "age": 35,
+        "ca": 74
+      },
+      {
+        "id": "real-max-kruse",
+        "english": "Max Kruse",
+        "name": "马克斯·克鲁泽",
+        "position": "AM",
+        "age": 33,
+        "ca": 84
+      },
+      {
+        "id": "real-marcus-ingvartsen",
+        "english": "Marcus Ingvartsen",
+        "name": "英瓦特森",
+        "position": "ST",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-sheraldo-becker",
+        "english": "Sheraldo Becker",
+        "name": "贝克尔",
+        "position": "RW",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-marius-bulter",
+        "english": "Marius Bulter",
+        "name": "比尔特",
+        "position": "LW",
+        "age": 28,
+        "ca": 74
+      },
+      {
+        "id": "real-taiwo-awoniyi",
+        "english": "Taiwo Awoniyi",
+        "name": "阿沃尼伊",
+        "position": "ST",
+        "age": 23,
+        "ca": 78
+      },
+      {
+        "id": "real-joel-pohjanpalo",
+        "english": "Joel Pohjanpalo",
+        "name": "波赫扬帕洛",
+        "position": "ST",
+        "age": 26,
+        "ca": 75
+      },
+      {
+        "id": "real-cedric-teuchert",
+        "english": "Cedric Teuchert",
+        "name": "托伊歇特",
+        "position": "ST",
+        "age": 24,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "g7",
+    "name": "门兴格拉德巴赫",
+    "coach": "罗泽（许特尔已确定接任）",
+    "cash": 65000000,
+    "budget": 30000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-yann-sommer",
+        "english": "Yann Sommer",
+        "name": "索默",
+        "position": "GK",
+        "age": 32,
+        "ca": 87
+      },
+      {
+        "id": "real-tobias-sippel",
+        "english": "Tobias Sippel",
+        "name": "西佩尔",
+        "position": "GK",
+        "age": 33,
+        "ca": 73
+      },
+      {
+        "id": "real-matthias-ginter",
+        "english": "Matthias Ginter",
+        "name": "金特尔",
+        "position": "CB",
+        "age": 27,
+        "ca": 85
+      },
+      {
+        "id": "real-nico-elvedi",
+        "english": "Nico Elvedi",
+        "name": "埃尔维迪",
+        "position": "CB",
+        "age": 24,
+        "ca": 82
+      },
+      {
+        "id": "real-tony-jantschke",
+        "english": "Tony Jantschke",
+        "name": "扬奇克",
+        "position": "CB",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-jordan-beyer",
+        "english": "Jordan Beyer",
+        "name": "拜尔",
+        "position": "CB",
+        "age": 21,
+        "ca": 72
+      },
+      {
+        "id": "real-stefan-lainer",
+        "english": "Stefan Lainer",
+        "name": "莱纳",
+        "position": "RB",
+        "age": 28,
+        "ca": 80
+      },
+      {
+        "id": "real-michael-lang",
+        "english": "Michael Lang",
+        "name": "迈克尔·朗",
+        "position": "RB",
+        "age": 30,
+        "ca": 73
+      },
+      {
+        "id": "real-ramy-bensebaini",
+        "english": "Ramy Bensebaini",
+        "name": "本塞拜尼",
+        "position": "LB",
+        "age": 26,
+        "ca": 82
+      },
+      {
+        "id": "real-oscar-wendt",
+        "english": "Oscar Wendt",
+        "name": "文特",
+        "position": "LB",
+        "age": 35,
+        "ca": 74
+      },
+      {
+        "id": "real-denis-zakaria",
+        "english": "Denis Zakaria",
+        "name": "扎卡里亚",
+        "position": "DM",
+        "age": 24,
+        "ca": 84
+      },
+      {
+        "id": "real-christoph-kramer",
+        "english": "Christoph Kramer",
+        "name": "克拉默",
+        "position": "DM",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-florian-neuhaus",
+        "english": "Florian Neuhaus",
+        "name": "诺伊豪斯",
+        "position": "CM",
+        "age": 24,
+        "ca": 85
+      },
+      {
+        "id": "real-jonas-hofmann",
+        "english": "Jonas Hofmann",
+        "name": "霍夫曼",
+        "position": "RW",
+        "age": 28,
+        "ca": 83
+      },
+      {
+        "id": "real-hannes-wolf",
+        "english": "Hannes Wolf",
+        "name": "汉内斯·沃尔夫",
+        "position": "AM",
+        "age": 22,
+        "ca": 75
+      },
+      {
+        "id": "real-lars-stindl",
+        "english": "Lars Stindl",
+        "name": "施廷德尔",
+        "position": "AM",
+        "age": 32,
+        "ca": 84
+      },
+      {
+        "id": "real-patrick-herrmann",
+        "english": "Patrick Herrmann",
+        "name": "赫尔曼",
+        "position": "RW",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-valentino-lazaro",
+        "english": "Valentino Lazaro",
+        "name": "拉扎罗",
+        "position": "RW",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-marcus-thuram",
+        "english": "Marcus Thuram",
+        "name": "马库斯·图拉姆",
+        "position": "LW",
+        "age": 23,
+        "ca": 84
+      },
+      {
+        "id": "real-alassane-plea",
+        "english": "Alassane Plea",
+        "name": "普莱亚",
+        "position": "ST",
+        "age": 28,
+        "ca": 83
+      },
+      {
+        "id": "real-breel-embolo",
+        "english": "Breel Embolo",
+        "name": "恩博洛",
+        "position": "ST",
+        "age": 24,
+        "ca": 81
+      }
+    ]
+  },
+  {
+    "id": "g8",
+    "name": "斯图加特",
+    "coach": "马塔拉佐",
+    "cash": 45000000,
+    "budget": 22000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-gregor-kobel",
+        "english": "Gregor Kobel",
+        "name": "科贝尔",
+        "position": "GK",
+        "age": 23,
+        "ca": 82
+      },
+      {
+        "id": "real-fabian-bredlow",
+        "english": "Fabian Bredlow",
+        "name": "布雷德洛",
+        "position": "GK",
+        "age": 26,
+        "ca": 71
+      },
+      {
+        "id": "real-waldemar-anton",
+        "english": "Waldemar Anton",
+        "name": "安东",
+        "position": "CB",
+        "age": 24,
+        "ca": 79
+      },
+      {
+        "id": "real-marc-oliver-kempf",
+        "english": "Marc Oliver Kempf",
+        "name": "肯普夫",
+        "position": "CB",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-konstantinos-mavropanos",
+        "english": "Konstantinos Mavropanos",
+        "name": "马夫罗帕诺斯",
+        "position": "CB",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-pascal-stenzel",
+        "english": "Pascal Stenzel",
+        "name": "施滕泽尔",
+        "position": "RB",
+        "age": 25,
+        "ca": 75
+      },
+      {
+        "id": "real-borna-sosa",
+        "english": "Borna Sosa",
+        "name": "索萨",
+        "position": "LB",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-roberto-massimo",
+        "english": "Roberto Massimo",
+        "name": "马西莫",
+        "position": "RW",
+        "age": 20,
+        "ca": 71
+      },
+      {
+        "id": "real-atakan-karazor",
+        "english": "Atakan Karazor",
+        "name": "卡拉佐尔",
+        "position": "DM",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-wataru-endo",
+        "english": "Wataru Endo",
+        "name": "远藤航",
+        "position": "DM",
+        "age": 28,
+        "ca": 84
+      },
+      {
+        "id": "real-orel-mangala",
+        "english": "Orel Mangala",
+        "name": "奥雷尔·曼加拉",
+        "position": "CM",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-philipp-forster",
+        "english": "Philipp Forster",
+        "name": "菲利普·福斯特",
+        "position": "AM",
+        "age": 26,
+        "ca": 75
+      },
+      {
+        "id": "real-daniel-didavi",
+        "english": "Daniel Didavi",
+        "name": "迪达维",
+        "position": "AM",
+        "age": 31,
+        "ca": 77
+      },
+      {
+        "id": "real-gonzalo-castro",
+        "english": "Gonzalo Castro",
+        "name": "贡萨洛·卡斯特罗",
+        "position": "CM",
+        "age": 33,
+        "ca": 78
+      },
+      {
+        "id": "real-naouirou-ahamada",
+        "english": "Naouirou Ahamada",
+        "name": "阿哈马达",
+        "position": "CM",
+        "age": 19,
+        "ca": 67
+      },
+      {
+        "id": "real-tanguy-coulibaly",
+        "english": "Tanguy Coulibaly",
+        "name": "坦吉·库利巴利",
+        "position": "LW",
+        "age": 20,
+        "ca": 73
+      },
+      {
+        "id": "real-silas-katompa-mvumpa",
+        "english": "Silas Katompa Mvumpa",
+        "name": "西拉斯",
+        "position": "RW",
+        "age": 22,
+        "ca": 82
+      },
+      {
+        "id": "real-nicolas-gonzalez",
+        "english": "Nicolas Gonzalez",
+        "name": "尼古拉斯·冈萨雷斯",
+        "position": "LW",
+        "age": 23,
+        "ca": 82
+      },
+      {
+        "id": "real-sasa-kalajdzic",
+        "english": "Sasa Kalajdzic",
+        "name": "卡拉季奇",
+        "position": "ST",
+        "age": 23,
+        "ca": 83
+      },
+      {
+        "id": "real-hamadi-al-ghaddioui",
+        "english": "Hamadi Al Ghaddioui",
+        "name": "阿尔加迪乌伊",
+        "position": "ST",
+        "age": 30,
+        "ca": 71
+      },
+      {
+        "id": "real-mateo-klimowicz",
+        "english": "Mateo Klimowicz",
+        "name": "克利莫维奇",
+        "position": "AM",
+        "age": 20,
+        "ca": 72
+      }
+    ]
+  },
+  {
+    "id": "g9",
+    "name": "弗赖堡",
+    "coach": "施特赖希",
+    "cash": 43000000,
+    "budget": 20000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-florian-muller",
+        "english": "Florian Muller",
+        "name": "弗洛里安·穆勒",
+        "position": "GK",
+        "age": 23,
+        "ca": 79
+      },
+      {
+        "id": "real-benjamin-uphoff",
+        "english": "Benjamin Uphoff",
+        "name": "乌普霍夫",
+        "position": "GK",
+        "age": 27,
+        "ca": 69
+      },
+      {
+        "id": "real-mark-flekken",
+        "english": "Mark Flekken",
+        "name": "弗莱肯",
+        "position": "GK",
+        "age": 27,
+        "ca": 77
+      },
+      {
+        "id": "real-philipp-lienhart",
+        "english": "Philipp Lienhart",
+        "name": "林哈特",
+        "position": "CB",
+        "age": 24,
+        "ca": 80
+      },
+      {
+        "id": "real-keven-schlotterbeck",
+        "english": "Keven Schlotterbeck",
+        "name": "凯文·施洛特贝克",
+        "position": "CB",
+        "age": 24,
+        "ca": 77
+      },
+      {
+        "id": "real-dominique-heintz",
+        "english": "Dominique Heintz",
+        "name": "海因茨",
+        "position": "CB",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-manuel-gulde",
+        "english": "Manuel Gulde",
+        "name": "古尔德",
+        "position": "CB",
+        "age": 30,
+        "ca": 76
+      },
+      {
+        "id": "real-jonathan-schmid",
+        "english": "Jonathan Schmid",
+        "name": "施密德",
+        "position": "RB",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-lukas-kubler",
+        "english": "Lukas Kubler",
+        "name": "库布勒",
+        "position": "RB",
+        "age": 28,
+        "ca": 75
+      },
+      {
+        "id": "real-christian-gunter",
+        "english": "Christian Gunter",
+        "name": "京特尔",
+        "position": "LB",
+        "age": 28,
+        "ca": 83
+      },
+      {
+        "id": "real-nicolas-hofler",
+        "english": "Nicolas Hofler",
+        "name": "霍夫勒",
+        "position": "DM",
+        "age": 31,
+        "ca": 80
+      },
+      {
+        "id": "real-baptiste-santamaria",
+        "english": "Baptiste Santamaria",
+        "name": "圣马里亚",
+        "position": "DM",
+        "age": 26,
+        "ca": 80
+      },
+      {
+        "id": "real-yannik-keitel",
+        "english": "Yannik Keitel",
+        "name": "凯特尔",
+        "position": "CM",
+        "age": 21,
+        "ca": 71
+      },
+      {
+        "id": "real-janik-haberer",
+        "english": "Janik Haberer",
+        "name": "哈贝勒",
+        "position": "CM",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-woo-yeong-jeong",
+        "english": "Woo-yeong Jeong",
+        "name": "郑优营",
+        "position": "AM",
+        "age": 21,
+        "ca": 74
+      },
+      {
+        "id": "real-vincenzo-grifo",
+        "english": "Vincenzo Grifo",
+        "name": "格里福",
+        "position": "LW",
+        "age": 28,
+        "ca": 84
+      },
+      {
+        "id": "real-roland-sallai",
+        "english": "Roland Sallai",
+        "name": "绍洛伊",
+        "position": "RW",
+        "age": 24,
+        "ca": 79
+      },
+      {
+        "id": "real-brandon-borrello",
+        "english": "Brandon Borrello",
+        "name": "博雷洛",
+        "position": "RW",
+        "age": 25,
+        "ca": 70
+      },
+      {
+        "id": "real-lucas-holer",
+        "english": "Lucas Holer",
+        "name": "赫勒",
+        "position": "ST",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-ermedin-demirovic",
+        "english": "Ermedin Demirovic",
+        "name": "德米罗维奇",
+        "position": "ST",
+        "age": 23,
+        "ca": 78
+      },
+      {
+        "id": "real-nils-petersen",
+        "english": "Nils Petersen",
+        "name": "彼得森",
+        "position": "ST",
+        "age": 32,
+        "ca": 79
+      },
+      {
+        "id": "real-guus-til",
+        "english": "Guus Til",
+        "name": "蒂尔",
+        "position": "AM",
+        "age": 23,
+        "ca": 75
+      }
+    ]
+  },
+  {
+    "id": "g10",
+    "name": "霍芬海姆",
+    "coach": "塞巴斯蒂安·赫内斯",
+    "cash": 50000000,
+    "budget": 24000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-oliver-baumann",
+        "english": "Oliver Baumann",
+        "name": "鲍曼",
+        "position": "GK",
+        "age": 30,
+        "ca": 84
+      },
+      {
+        "id": "real-philipp-pentke",
+        "english": "Philipp Pentke",
+        "name": "彭特克",
+        "position": "GK",
+        "age": 36,
+        "ca": 71
+      },
+      {
+        "id": "real-kevin-vogt",
+        "english": "Kevin Vogt",
+        "name": "福格特",
+        "position": "CB",
+        "age": 29,
+        "ca": 80
+      },
+      {
+        "id": "real-benjamin-hubner",
+        "english": "Benjamin Hubner",
+        "name": "本雅明·许布纳",
+        "position": "CB",
+        "age": 31,
+        "ca": 78
+      },
+      {
+        "id": "real-stefan-posch",
+        "english": "Stefan Posch",
+        "name": "波施",
+        "position": "CB",
+        "age": 24,
+        "ca": 79
+      },
+      {
+        "id": "real-kevin-akpoguma",
+        "english": "Kevin Akpoguma",
+        "name": "阿克波古马",
+        "position": "CB",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-chris-richards",
+        "english": "Chris Richards",
+        "name": "克里斯·理查兹",
+        "position": "CB",
+        "age": 21,
+        "ca": 76
+      },
+      {
+        "id": "real-pavel-kaderabek",
+        "english": "Pavel Kaderabek",
+        "name": "卡德扎贝克",
+        "position": "RB",
+        "age": 29,
+        "ca": 82
+      },
+      {
+        "id": "real-kasim-adams",
+        "english": "Kasim Adams",
+        "name": "卡西姆·亚当斯",
+        "position": "CB",
+        "age": 25,
+        "ca": 74
+      },
+      {
+        "id": "real-robert-skov",
+        "english": "Robert Skov",
+        "name": "斯科夫",
+        "position": "RW",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-sebastian-rudy",
+        "english": "Sebastian Rudy",
+        "name": "鲁迪",
+        "position": "DM",
+        "age": 31,
+        "ca": 80
+      },
+      {
+        "id": "real-diadie-samassekou",
+        "english": "Diadie Samassekou",
+        "name": "萨马塞库",
+        "position": "DM",
+        "age": 25,
+        "ca": 81
+      },
+      {
+        "id": "real-florian-grillitsch",
+        "english": "Florian Grillitsch",
+        "name": "格里利奇",
+        "position": "CM",
+        "age": 25,
+        "ca": 82
+      },
+      {
+        "id": "real-dennis-geiger",
+        "english": "Dennis Geiger",
+        "name": "盖格尔",
+        "position": "CM",
+        "age": 22,
+        "ca": 76
+      },
+      {
+        "id": "real-christoph-baumgartner",
+        "english": "Christoph Baumgartner",
+        "name": "鲍姆加特纳",
+        "position": "AM",
+        "age": 21,
+        "ca": 82
+      },
+      {
+        "id": "real-ihlas-bebou",
+        "english": "Ihlas Bebou",
+        "name": "贝布",
+        "position": "RW",
+        "age": 27,
+        "ca": 80
+      },
+      {
+        "id": "real-munas-dabbur",
+        "english": "Munas Dabbur",
+        "name": "达布尔",
+        "position": "ST",
+        "age": 29,
+        "ca": 79
+      },
+      {
+        "id": "real-andrej-kramaric",
+        "english": "Andrej Kramaric",
+        "name": "克拉马里奇",
+        "position": "ST",
+        "age": 29,
+        "ca": 88
+      },
+      {
+        "id": "real-ishak-belfodil",
+        "english": "Ishak Belfodil",
+        "name": "贝尔福迪尔",
+        "position": "ST",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-sargis-adamyan",
+        "english": "Sargis Adamyan",
+        "name": "阿达米扬",
+        "position": "ST",
+        "age": 28,
+        "ca": 76
+      },
+      {
+        "id": "real-georginio-rutter",
+        "english": "Georginio Rutter",
+        "name": "吕特",
+        "position": "ST",
+        "age": 19,
+        "ca": 72
+      }
+    ]
+  },
+  {
+    "id": "g11",
+    "name": "美因茨",
+    "coach": "博·斯文松",
+    "cash": 34000000,
+    "budget": 15000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-robin-zentner",
+        "english": "Robin Zentner",
+        "name": "岑特纳",
+        "position": "GK",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-finn-dahmen",
+        "english": "Finn Dahmen",
+        "name": "达门",
+        "position": "GK",
+        "age": 23,
+        "ca": 69
+      },
+      {
+        "id": "real-moussa-niakhate",
+        "english": "Moussa Niakhate",
+        "name": "尼亚卡特",
+        "position": "CB",
+        "age": 25,
+        "ca": 81
+      },
+      {
+        "id": "real-jeremiah-st-juste",
+        "english": "Jeremiah St Juste",
+        "name": "圣朱斯特",
+        "position": "CB",
+        "age": 24,
+        "ca": 79
+      },
+      {
+        "id": "real-alexander-hack",
+        "english": "Alexander Hack",
+        "name": "哈克",
+        "position": "CB",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-stefan-bell",
+        "english": "Stefan Bell",
+        "name": "施特凡·贝尔",
+        "position": "CB",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-luca-kilian",
+        "english": "Luca Kilian",
+        "name": "基利安",
+        "position": "CB",
+        "age": 21,
+        "ca": 72
+      },
+      {
+        "id": "real-daniel-brosinski",
+        "english": "Daniel Brosinski",
+        "name": "布罗辛斯基",
+        "position": "RB",
+        "age": 32,
+        "ca": 75
+      },
+      {
+        "id": "real-danny-da-costa",
+        "english": "Danny da Costa",
+        "name": "达科斯塔",
+        "position": "RB",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-phillipp-mwene",
+        "english": "Phillipp Mwene",
+        "name": "姆韦内",
+        "position": "LB",
+        "age": 27,
+        "ca": 75
+      },
+      {
+        "id": "real-jean-paul-boetius",
+        "english": "Jean-Paul Boetius",
+        "name": "博埃蒂乌斯",
+        "position": "AM",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-leandro-barreiro",
+        "english": "Leandro Barreiro",
+        "name": "巴雷罗",
+        "position": "CM",
+        "age": 21,
+        "ca": 76
+      },
+      {
+        "id": "real-danny-latza",
+        "english": "Danny Latza",
+        "name": "拉察",
+        "position": "CM",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-kevin-stoger",
+        "english": "Kevin Stoger",
+        "name": "施特格尔",
+        "position": "AM",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-karim-onisiwo",
+        "english": "Karim Onisiwo",
+        "name": "奥尼西沃",
+        "position": "ST",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-jonathan-burkardt",
+        "english": "Jonathan Burkardt",
+        "name": "伯卡特",
+        "position": "ST",
+        "age": 20,
+        "ca": 76
+      },
+      {
+        "id": "real-robin-quaison",
+        "english": "Robin Quaison",
+        "name": "夸伊松",
+        "position": "ST",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-adam-szalai",
+        "english": "Adam Szalai",
+        "name": "亚当·绍洛伊",
+        "position": "ST",
+        "age": 33,
+        "ca": 74
+      },
+      {
+        "id": "real-robert-glatzel",
+        "english": "Robert Glatzel",
+        "name": "格拉策尔",
+        "position": "ST",
+        "age": 27,
+        "ca": 75
+      },
+      {
+        "id": "real-levin-oztunali",
+        "english": "Levin Oztunali",
+        "name": "厄兹图纳利",
+        "position": "RW",
+        "age": 25,
+        "ca": 75
+      }
+    ]
+  },
+  {
+    "id": "g12",
+    "name": "奥格斯堡",
+    "coach": "马库斯·魏因齐尔",
+    "cash": 34000000,
+    "budget": 15000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-rafal-gikiewicz",
+        "english": "Rafal Gikiewicz",
+        "name": "吉凯维奇",
+        "position": "GK",
+        "age": 33,
+        "ca": 80
+      },
+      {
+        "id": "real-tomas-koubek",
+        "english": "Tomas Koubek",
+        "name": "库贝克",
+        "position": "GK",
+        "age": 28,
+        "ca": 72
+      },
+      {
+        "id": "real-jeffrey-gouweleeuw",
+        "english": "Jeffrey Gouweleeuw",
+        "name": "古韦利乌",
+        "position": "CB",
+        "age": 29,
+        "ca": 80
+      },
+      {
+        "id": "real-felix-uduokhai",
+        "english": "Felix Uduokhai",
+        "name": "乌多凯",
+        "position": "CB",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-reece-oxford",
+        "english": "Reece Oxford",
+        "name": "里斯·牛津",
+        "position": "CB",
+        "age": 22,
+        "ca": 73
+      },
+      {
+        "id": "real-marek-suchy",
+        "english": "Marek Suchy",
+        "name": "苏希",
+        "position": "CB",
+        "age": 33,
+        "ca": 71
+      },
+      {
+        "id": "real-robert-gumny",
+        "english": "Robert Gumny",
+        "name": "古姆尼",
+        "position": "RB",
+        "age": 22,
+        "ca": 74
+      },
+      {
+        "id": "real-raphael-framberger",
+        "english": "Raphael Framberger",
+        "name": "弗兰贝格尔",
+        "position": "RB",
+        "age": 25,
+        "ca": 74
+      },
+      {
+        "id": "real-iago-amaral",
+        "english": "Iago Amaral",
+        "name": "伊阿古",
+        "position": "LB",
+        "age": 24,
+        "ca": 76
+      },
+      {
+        "id": "real-mads-pedersen",
+        "english": "Mads Pedersen",
+        "name": "马兹·彼得森",
+        "position": "LB",
+        "age": 24,
+        "ca": 72
+      },
+      {
+        "id": "real-tobias-strobl",
+        "english": "Tobias Strobl",
+        "name": "施特罗布尔",
+        "position": "DM",
+        "age": 31,
+        "ca": 76
+      },
+      {
+        "id": "real-carlos-gruezo",
+        "english": "Carlos Gruezo",
+        "name": "格鲁埃索",
+        "position": "DM",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-daniel-caligiuri",
+        "english": "Daniel Caligiuri",
+        "name": "卡利朱里",
+        "position": "RW",
+        "age": 33,
+        "ca": 79
+      },
+      {
+        "id": "real-marco-richter",
+        "english": "Marco Richter",
+        "name": "里希特",
+        "position": "RW",
+        "age": 23,
+        "ca": 78
+      },
+      {
+        "id": "real-ruben-vargas",
+        "english": "Ruben Vargas",
+        "name": "鲁文·巴尔加斯",
+        "position": "LW",
+        "age": 22,
+        "ca": 79
+      },
+      {
+        "id": "real-andre-hahn",
+        "english": "Andre Hahn",
+        "name": "安德烈·哈恩",
+        "position": "RW",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-noah-sarenren-bazee",
+        "english": "Noah Sarenren Bazee",
+        "name": "萨伦伦-巴泽",
+        "position": "RW",
+        "age": 24,
+        "ca": 72
+      },
+      {
+        "id": "real-michael-gregoritsch",
+        "english": "Michael Gregoritsch",
+        "name": "格雷戈里奇",
+        "position": "ST",
+        "age": 27,
+        "ca": 77
+      },
+      {
+        "id": "real-florian-niederlechner",
+        "english": "Florian Niederlechner",
+        "name": "尼德莱希纳",
+        "position": "ST",
+        "age": 30,
+        "ca": 78
+      },
+      {
+        "id": "real-alfred-finnbogason",
+        "english": "Alfred Finnbogason",
+        "name": "芬博阿松",
+        "position": "ST",
+        "age": 32,
+        "ca": 76
+      },
+      {
+        "id": "real-fredrik-jensen",
+        "english": "Fredrik Jensen",
+        "name": "弗雷德里克·延森",
+        "position": "AM",
+        "age": 23,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "g13",
+    "name": "柏林赫塔",
+    "coach": "帕尔·达尔道伊",
+    "cash": 60000000,
+    "budget": 28000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-alexander-schwolow",
+        "english": "Alexander Schwolow",
+        "name": "施沃洛",
+        "position": "GK",
+        "age": 29,
+        "ca": 81
+      },
+      {
+        "id": "real-rune-jarstein",
+        "english": "Rune Jarstein",
+        "name": "亚尔斯泰因",
+        "position": "GK",
+        "age": 36,
+        "ca": 77
+      },
+      {
+        "id": "real-nils-korber",
+        "english": "Nils Korber",
+        "name": "科尔伯",
+        "position": "GK",
+        "age": 24,
+        "ca": 67
+      },
+      {
+        "id": "real-dedryck-boyata",
+        "english": "Dedryck Boyata",
+        "name": "博亚塔",
+        "position": "CB",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-niklas-stark",
+        "english": "Niklas Stark",
+        "name": "施塔克",
+        "position": "CB",
+        "age": 26,
+        "ca": 80
+      },
+      {
+        "id": "real-jordan-torunarigha",
+        "english": "Jordan Torunarigha",
+        "name": "托鲁纳里加",
+        "position": "CB",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-marton-dardai",
+        "english": "Marton Dardai",
+        "name": "马尔顿·达尔道伊",
+        "position": "CB",
+        "age": 19,
+        "ca": 72
+      },
+      {
+        "id": "real-lukas-netz",
+        "english": "Lukas Netz",
+        "name": "卢卡·内茨",
+        "position": "LB",
+        "age": 18,
+        "ca": 70
+      },
+      {
+        "id": "real-marvin-plattenhardt",
+        "english": "Marvin Plattenhardt",
+        "name": "普拉滕哈特",
+        "position": "LB",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-maximilian-mittelstadt",
+        "english": "Maximilian Mittelstadt",
+        "name": "米特尔施泰特",
+        "position": "LB",
+        "age": 24,
+        "ca": 77
+      },
+      {
+        "id": "real-peter-pekarik",
+        "english": "Peter Pekarik",
+        "name": "佩卡里克",
+        "position": "RB",
+        "age": 34,
+        "ca": 74
+      },
+      {
+        "id": "real-deyovaisio-zeefuik",
+        "english": "Deyovaisio Zeefuik",
+        "name": "泽弗伊克",
+        "position": "RB",
+        "age": 23,
+        "ca": 75
+      },
+      {
+        "id": "real-santiago-ascacibar",
+        "english": "Santiago Ascacibar",
+        "name": "阿斯卡西瓦尔",
+        "position": "DM",
+        "age": 24,
+        "ca": 79
+      },
+      {
+        "id": "real-lucas-tousart",
+        "english": "Lucas Tousart",
+        "name": "图萨尔",
+        "position": "DM",
+        "age": 24,
+        "ca": 80
+      },
+      {
+        "id": "real-vladimir-darida",
+        "english": "Vladimir Darida",
+        "name": "达里达",
+        "position": "CM",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-javairo-dilrosun",
+        "english": "Javairo Dilrosun",
+        "name": "迪尔罗孙",
+        "position": "LW",
+        "age": 22,
+        "ca": 76
+      },
+      {
+        "id": "real-dodi-lukebakio",
+        "english": "Dodi Lukebakio",
+        "name": "卢克巴基奥",
+        "position": "RW",
+        "age": 23,
+        "ca": 79
+      },
+      {
+        "id": "real-matheus-cunha",
+        "english": "Matheus Cunha",
+        "name": "马特乌斯·库尼亚",
+        "position": "AM",
+        "age": 22,
+        "ca": 84
+      },
+      {
+        "id": "real-jhon-cordoba",
+        "english": "Jhon Cordoba",
+        "name": "约翰·科尔多瓦",
+        "position": "ST",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-krzysztof-piatek",
+        "english": "Krzysztof Piatek",
+        "name": "皮亚特克",
+        "position": "ST",
+        "age": 25,
+        "ca": 81
+      },
+      {
+        "id": "real-nemanja-radonjic",
+        "english": "Nemanja Radonjic",
+        "name": "拉多尼奇",
+        "position": "LW",
+        "age": 25,
+        "ca": 76
+      }
+    ]
+  },
+  {
+    "id": "g14",
+    "name": "比勒费尔德",
+    "coach": "弗兰克·克拉默",
+    "cash": 24000000,
+    "budget": 10000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-stefan-ortega",
+        "english": "Stefan Ortega",
+        "name": "奥尔特加",
+        "position": "GK",
+        "age": 28,
+        "ca": 80
+      },
+      {
+        "id": "real-oscar-linner",
+        "english": "Oscar Linner",
+        "name": "林内尔",
+        "position": "GK",
+        "age": 24,
+        "ca": 68
+      },
+      {
+        "id": "real-joakim-nilsson",
+        "english": "Joakim Nilsson",
+        "name": "约阿基姆·尼尔松",
+        "position": "CB",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-amos-pieper",
+        "english": "Amos Pieper",
+        "name": "皮珀",
+        "position": "CB",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-mike-van-der-hoorn",
+        "english": "Mike van der Hoorn",
+        "name": "范德霍恩",
+        "position": "CB",
+        "age": 28,
+        "ca": 75
+      },
+      {
+        "id": "real-jacob-barrett-laursen",
+        "english": "Jacob Barrett Laursen",
+        "name": "劳尔森",
+        "position": "LB",
+        "age": 26,
+        "ca": 73
+      },
+      {
+        "id": "real-anderson-lucoqui",
+        "english": "Anderson Lucoqui",
+        "name": "卢科基",
+        "position": "LB",
+        "age": 23,
+        "ca": 73
+      },
+      {
+        "id": "real-cedric-brunner",
+        "english": "Cedric Brunner",
+        "name": "布伦纳",
+        "position": "RB",
+        "age": 27,
+        "ca": 75
+      },
+      {
+        "id": "real-nathan-de-medina",
+        "english": "Nathan de Medina",
+        "name": "德梅迪纳",
+        "position": "RB",
+        "age": 23,
+        "ca": 72
+      },
+      {
+        "id": "real-manuel-prietl",
+        "english": "Manuel Prietl",
+        "name": "普里特尔",
+        "position": "DM",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-fabian-kunze",
+        "english": "Fabian Kunze",
+        "name": "昆策",
+        "position": "DM",
+        "age": 22,
+        "ca": 73
+      },
+      {
+        "id": "real-marcel-hartel",
+        "english": "Marcel Hartel",
+        "name": "哈特尔",
+        "position": "CM",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-reinhold-yabo",
+        "english": "Reinhold Yabo",
+        "name": "雅博",
+        "position": "CM",
+        "age": 29,
+        "ca": 74
+      },
+      {
+        "id": "real-arne-maier",
+        "english": "Arne Maier",
+        "name": "阿尔内·迈尔",
+        "position": "CM",
+        "age": 22,
+        "ca": 77
+      },
+      {
+        "id": "real-ritsu-doan",
+        "english": "Ritsu Doan",
+        "name": "堂安律",
+        "position": "RW",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-christian-gebauer",
+        "english": "Christian Gebauer",
+        "name": "格鲍尔",
+        "position": "RW",
+        "age": 27,
+        "ca": 71
+      },
+      {
+        "id": "real-andreas-voglsammer",
+        "english": "Andreas Voglsammer",
+        "name": "福格尔萨默",
+        "position": "ST",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-fabian-klos",
+        "english": "Fabian Klos",
+        "name": "克洛斯",
+        "position": "ST",
+        "age": 33,
+        "ca": 77
+      },
+      {
+        "id": "real-sergio-cordova",
+        "english": "Sergio Cordova",
+        "name": "塞尔希奥·科尔多瓦",
+        "position": "ST",
+        "age": 23,
+        "ca": 73
+      },
+      {
+        "id": "real-sven-schipplock",
+        "english": "Sven Schipplock",
+        "name": "席普洛克",
+        "position": "ST",
+        "age": 32,
+        "ca": 71
+      },
+      {
+        "id": "real-masaya-okugawa",
+        "english": "Masaya Okugawa",
+        "name": "奥川雅也",
+        "position": "AM",
+        "age": 25,
+        "ca": 76
+      }
+    ]
+  },
+  {
+    "id": "g15",
+    "name": "科隆",
+    "coach": "芬克尔（鲍姆加特已确定接任）",
+    "cash": 33000000,
+    "budget": 14000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-timo-horn",
+        "english": "Timo Horn",
+        "name": "蒂莫·霍恩",
+        "position": "GK",
+        "age": 28,
+        "ca": 80
+      },
+      {
+        "id": "real-ron-robert-zieler",
+        "english": "Ron-Robert Zieler",
+        "name": "齐勒",
+        "position": "GK",
+        "age": 32,
+        "ca": 76
+      },
+      {
+        "id": "real-rafael-czichos",
+        "english": "Rafael Czichos",
+        "name": "齐乔斯",
+        "position": "CB",
+        "age": 31,
+        "ca": 77
+      },
+      {
+        "id": "real-sebastiaan-bornauw",
+        "english": "Sebastiaan Bornauw",
+        "name": "博尔瑙",
+        "position": "CB",
+        "age": 22,
+        "ca": 79
+      },
+      {
+        "id": "real-jorge-mere",
+        "english": "Jorge Mere",
+        "name": "豪尔赫·梅雷",
+        "position": "CB",
+        "age": 24,
+        "ca": 76
+      },
+      {
+        "id": "real-benno-schmitz",
+        "english": "Benno Schmitz",
+        "name": "施米茨",
+        "position": "RB",
+        "age": 26,
+        "ca": 74
+      },
+      {
+        "id": "real-kingsley-ehizibue",
+        "english": "Kingsley Ehizibue",
+        "name": "埃希兹布",
+        "position": "RB",
+        "age": 26,
+        "ca": 75
+      },
+      {
+        "id": "real-jannes-horn",
+        "english": "Jannes Horn",
+        "name": "扬内斯·霍恩",
+        "position": "LB",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-jonas-hector",
+        "english": "Jonas Hector",
+        "name": "赫克托",
+        "position": "LB",
+        "age": 31,
+        "ca": 82
+      },
+      {
+        "id": "real-ellyes-skhiri",
+        "english": "Ellyes Skhiri",
+        "name": "斯希里",
+        "position": "DM",
+        "age": 26,
+        "ca": 83
+      },
+      {
+        "id": "real-salih-ozcan",
+        "english": "Salih Ozcan",
+        "name": "厄兹詹",
+        "position": "CM",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-ondrej-duda",
+        "english": "Ondrej Duda",
+        "name": "杜达",
+        "position": "AM",
+        "age": 26,
+        "ca": 81
+      },
+      {
+        "id": "real-dominick-drexler",
+        "english": "Dominick Drexler",
+        "name": "德雷克斯勒",
+        "position": "AM",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-jan-thielmann",
+        "english": "Jan Thielmann",
+        "name": "蒂尔曼",
+        "position": "RW",
+        "age": 19,
+        "ca": 74
+      },
+      {
+        "id": "real-ismail-jakobs",
+        "english": "Ismail Jakobs",
+        "name": "雅各布斯",
+        "position": "LW",
+        "age": 21,
+        "ca": 76
+      },
+      {
+        "id": "real-florian-kainz",
+        "english": "Florian Kainz",
+        "name": "凯因茨",
+        "position": "LW",
+        "age": 28,
+        "ca": 79
+      },
+      {
+        "id": "real-marius-wolf",
+        "english": "Marius Wolf",
+        "name": "马里乌斯·沃尔夫",
+        "position": "RW",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-sebastian-andersson",
+        "english": "Sebastian Andersson",
+        "name": "塞巴斯蒂安·安德松",
+        "position": "ST",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-anthony-modeste",
+        "english": "Anthony Modeste",
+        "name": "莫德斯特",
+        "position": "ST",
+        "age": 33,
+        "ca": 77
+      },
+      {
+        "id": "real-max-meyer",
+        "english": "Max Meyer",
+        "name": "马克斯·迈尔",
+        "position": "CM",
+        "age": 25,
+        "ca": 76
+      }
+    ]
+  },
+  {
+    "id": "g16",
+    "name": "波鸿",
+    "coach": "托马斯·赖斯",
+    "cash": 23000000,
+    "budget": 10000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-manuel-riemann",
+        "english": "Manuel Riemann",
+        "name": "里曼",
+        "position": "GK",
+        "age": 32,
+        "ca": 78
+      },
+      {
+        "id": "real-patrick-drewes",
+        "english": "Patrick Drewes",
+        "name": "德雷韦斯",
+        "position": "GK",
+        "age": 28,
+        "ca": 69
+      },
+      {
+        "id": "real-paul-grave",
+        "english": "Paul Grave",
+        "name": "格拉韦",
+        "position": "GK",
+        "age": 20,
+        "ca": 64
+      },
+      {
+        "id": "real-armel-bella-kotchap",
+        "english": "Armel Bella-Kotchap",
+        "name": "贝拉-科沙普",
+        "position": "CB",
+        "age": 19,
+        "ca": 76
+      },
+      {
+        "id": "real-maxim-leitsch",
+        "english": "Maxim Leitsch",
+        "name": "莱奇",
+        "position": "CB",
+        "age": 23,
+        "ca": 76
+      },
+      {
+        "id": "real-vasilios-lampropoulos",
+        "english": "Vasilios Lampropoulos",
+        "name": "兰布罗普洛斯",
+        "position": "CB",
+        "age": 31,
+        "ca": 73
+      },
+      {
+        "id": "real-saulo-decarli",
+        "english": "Saulo Decarli",
+        "name": "德卡利",
+        "position": "CB",
+        "age": 29,
+        "ca": 72
+      },
+      {
+        "id": "real-cristian-gamboa",
+        "english": "Cristian Gamboa",
+        "name": "甘博亚",
+        "position": "RB",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-herbert-bockhorn",
+        "english": "Herbert Bockhorn",
+        "name": "博克霍恩",
+        "position": "RB",
+        "age": 26,
+        "ca": 72
+      },
+      {
+        "id": "real-danilo-soares",
+        "english": "Danilo Soares",
+        "name": "达尼洛·苏亚雷斯",
+        "position": "LB",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-anthony-losilla",
+        "english": "Anthony Losilla",
+        "name": "洛西利亚",
+        "position": "DM",
+        "age": 35,
+        "ca": 76
+      },
+      {
+        "id": "real-robert-tesche",
+        "english": "Robert Tesche",
+        "name": "特舍",
+        "position": "CM",
+        "age": 34,
+        "ca": 75
+      },
+      {
+        "id": "real-thomas-eisfeld",
+        "english": "Thomas Eisfeld",
+        "name": "艾斯费尔德",
+        "position": "AM",
+        "age": 28,
+        "ca": 72
+      },
+      {
+        "id": "real-milos-pantovic",
+        "english": "Milos Pantovic",
+        "name": "潘托维奇",
+        "position": "AM",
+        "age": 24,
+        "ca": 73
+      },
+      {
+        "id": "real-raman-chibsah",
+        "english": "Raman Chibsah",
+        "name": "奇布萨",
+        "position": "DM",
+        "age": 28,
+        "ca": 71
+      },
+      {
+        "id": "real-danny-blum",
+        "english": "Danny Blum",
+        "name": "丹尼·布卢姆",
+        "position": "LW",
+        "age": 30,
+        "ca": 75
+      },
+      {
+        "id": "real-gerrit-holtmann",
+        "english": "Gerrit Holtmann",
+        "name": "霍尔特曼",
+        "position": "LW",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-simon-zoller",
+        "english": "Simon Zoller",
+        "name": "措勒",
+        "position": "ST",
+        "age": 29,
+        "ca": 79
+      },
+      {
+        "id": "real-silvere-ganvoula",
+        "english": "Silvere Ganvoula",
+        "name": "冈武拉",
+        "position": "ST",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-tarsis-bonga",
+        "english": "Tarsis Bonga",
+        "name": "邦加",
+        "position": "RW",
+        "age": 24,
+        "ca": 69
+      },
+      {
+        "id": "real-luis-hartwig",
+        "english": "Luis Hartwig",
+        "name": "哈特维希",
+        "position": "ST",
+        "age": 18,
+        "ca": 63
+      }
+    ]
+  },
+  {
+    "id": "g17",
+    "name": "菲尔特",
+    "coach": "斯特凡·莱特尔",
+    "cash": 20000000,
+    "budget": 8000000,
+    "league": "GER",
+    "players": [
+      {
+        "id": "real-sascha-burchert",
+        "english": "Sascha Burchert",
+        "name": "布尔歇特",
+        "position": "GK",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-marius-funk",
+        "english": "Marius Funk",
+        "name": "丰克",
+        "position": "GK",
+        "age": 25,
+        "ca": 69
+      },
+      {
+        "id": "real-maximilian-bauer",
+        "english": "Maximilian Bauer",
+        "name": "鲍尔",
+        "position": "CB",
+        "age": 21,
+        "ca": 74
+      },
+      {
+        "id": "real-paul-jaeckel",
+        "english": "Paul Jaeckel",
+        "name": "耶克尔",
+        "position": "CB",
+        "age": 22,
+        "ca": 75
+      },
+      {
+        "id": "real-gian-luca-itter",
+        "english": "Gian-Luca Itter",
+        "name": "伊特尔",
+        "position": "LB",
+        "age": 22,
+        "ca": 72
+      },
+      {
+        "id": "real-marco-meyerhofer",
+        "english": "Marco Meyerhofer",
+        "name": "迈尔霍费尔",
+        "position": "RB",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-simon-asta",
+        "english": "Simon Asta",
+        "name": "阿斯塔",
+        "position": "RB",
+        "age": 20,
+        "ca": 68
+      },
+      {
+        "id": "real-david-raum",
+        "english": "David Raum",
+        "name": "大卫·劳姆",
+        "position": "LB",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-hans-nunoo-sarpei",
+        "english": "Hans Nunoo Sarpei",
+        "name": "萨尔佩",
+        "position": "DM",
+        "age": 22,
+        "ca": 73
+      },
+      {
+        "id": "real-anton-stach",
+        "english": "Anton Stach",
+        "name": "施塔赫",
+        "position": "CM",
+        "age": 22,
+        "ca": 76
+      },
+      {
+        "id": "real-sebastian-ernst",
+        "english": "Sebastian Ernst",
+        "name": "恩斯特",
+        "position": "AM",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-paul-seguin",
+        "english": "Paul Seguin",
+        "name": "塞金",
+        "position": "CM",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-julian-green",
+        "english": "Julian Green",
+        "name": "朱利安·格林",
+        "position": "AM",
+        "age": 25,
+        "ca": 78
+      },
+      {
+        "id": "real-branimir-hrgota",
+        "english": "Branimir Hrgota",
+        "name": "赫尔戈塔",
+        "position": "ST",
+        "age": 28,
+        "ca": 79
+      },
+      {
+        "id": "real-havard-nielsen",
+        "english": "Havard Nielsen",
+        "name": "尼尔森",
+        "position": "ST",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-jamie-leweling",
+        "english": "Jamie Leweling",
+        "name": "莱韦林",
+        "position": "RW",
+        "age": 20,
+        "ca": 73
+      },
+      {
+        "id": "real-dickson-abiama",
+        "english": "Dickson Abiama",
+        "name": "阿比亚马",
+        "position": "ST",
+        "age": 22,
+        "ca": 72
+      },
+      {
+        "id": "real-timothy-tillman",
+        "english": "Timothy Tillman",
+        "name": "蒂尔曼",
+        "position": "CM",
+        "age": 22,
+        "ca": 72
+      },
+      {
+        "id": "real-robin-kehr",
+        "english": "Robin Kehr",
+        "name": "克尔",
+        "position": "LW",
+        "age": 21,
+        "ca": 69
+      },
+      {
+        "id": "real-abdourahmane-barry",
+        "english": "Abdourahmane Barry",
+        "name": "巴里",
+        "position": "CB",
+        "age": 21,
+        "ca": 69
+      },
+      {
+        "id": "real-marijan-cavar",
+        "english": "Marijan Cavar",
+        "name": "查瓦尔",
+        "position": "CM",
+        "age": 23,
+        "ca": 69
+      }
+    ]
   }
 ];

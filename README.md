@@ -16,3 +16,5 @@ npm run build
 GitHub Pages 使用 GitHub Actions 作为 Source。CI 工作流先运行测试、构建 Vite 静态网页，再部署 main 分支的构建产物。预期地址为 https://joao-ray.github.io/football-director-2021/ ，须以实际部署成功为准。长时间推进遇到转会窗开启或报价回复会暂停；窗口关闭后未完成的报价失效。
 
 M0.7: 五大联赛98队，2088名历史球员条目，1826场模拟联赛比赛。
+
+青年阵容扩充：2177名球员条目，新增89名，历史归属及租借待核验。

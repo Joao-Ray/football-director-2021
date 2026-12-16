@@ -1,6 +1,6 @@
-export type Player={id:string;name:string;clubId:string;age:number;position:string;ca:number;pa:number;value:number;wage:number;contractEnd:string;attributes:Record<string,number>};
+export type Player={id:string;name:string;english?:string;clubId:string;age:number;position:string;ca:number;pa:number;value:number;wage:number;contractEnd:string;attributes:Record<string,number>};
 export type Club={id:string;name:string;cash:number;budget:number;debt:number;coach:string;points:number;gf:number;ga:number;played:number};
 export type Offer={id:string;playerId:string;fee:number;due:string;status:'pending'|'accepted'|'rejected'|'completed';buyerId:string;sellerId:string};
 export type Match={date:string;home:string;away:string;hg:number;ag:number};
-export type World={schema:1;id:string;date:string;season:number;seed:number;revision:number;clubId:string;players:Player[];clubs:Club[];offers:Offer[];matches:Match[];messages:string[]};
+export type World={schema:1;dataset?:'real2021-preview-v1';id:string;date:string;season:number;seed:number;revision:number;clubId:string;players:Player[];clubs:Club[];offers:Offer[];matches:Match[];messages:string[]};
 export type Command={type:'advance';days:number}|{type:'offer';playerId:string;fee:number}|{type:'sign';offerId:string;wage:number;years:number};

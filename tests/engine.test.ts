@@ -4,3 +4,7 @@ test('transfer conserves cash and cannot repeat',()=>{let w=createWorld('c0',202
 
 test('advance pauses at winter window',()=>{let w=createWorld('c0',2021,'test');w=execute(w,{type:'advance',days:365});assert.equal(w.date,'2022-01-01');assert.ok(w.messages.includes('转会窗开启'))});
 test('accepted offers expire when window closes',()=>{let w=createWorld('c0',2021,'test');const p=w.players.find(p=>p.clubId==='c1')!;w=execute(w,{type:'offer',playerId:p.id,fee:p.value*2});w=execute(w,{type:'advance',days:3});assert.equal(w.offers[0].status,'accepted');w=execute(w,{type:'advance',days:100});assert.equal(w.offers[0].status,'rejected')});
+
+import {roundPairs} from '../packages/engine/src/index';
+test('real roster has unique players and six clubs',()=>{const w=createWorld('c0',2021,'test');assert.equal(w.dataset,'real2021-preview-v1');assert.equal(w.clubs.length,6);assert.equal(w.players.length,140);assert.equal(new Set(w.players.map(p=>p.id)).size,w.players.length);assert.ok(w.players.some(p=>p.name==='布鲁诺·费尔南德斯'&&p.clubId==='c0'));assert.ok(!w.players.some(p=>p.name==='桑乔'||p.name==='瓦拉内'||p.name==='克里斯蒂亚诺·罗纳尔多'));for(const c of w.clubs)assert.ok(w.players.filter(p=>p.clubId===c.id).length>=20)});
+test('balanced round robin',()=>{const w=createWorld('c0',2021,'test');const fixtures=Array.from({length:10},(_,i)=>roundPairs(w.clubs,i)).flat();assert.equal(fixtures.length,30);assert.equal(new Set(fixtures.map(([a,b])=>a.id+':'+b.id)).size,30);});

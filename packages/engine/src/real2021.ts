@@ -10499,5 +10499,3693 @@ export const roster2021 = [
         "ca": 69
       }
     ]
+  },
+  {
+    "id": "i0",
+    "name": "国际米兰",
+    "coach": "暂缺（孔蒂已离任）",
+    "cash": 85000000,
+    "budget": 38000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-samir-handanovic",
+        "english": "Samir Handanovic",
+        "name": "汉达诺维奇",
+        "position": "GK",
+        "age": 36,
+        "ca": 86
+      },
+      {
+        "id": "real-ionut-radu",
+        "english": "Ionut Radu",
+        "name": "拉杜",
+        "position": "GK",
+        "age": 24,
+        "ca": 72
+      },
+      {
+        "id": "real-milan-skriniar",
+        "english": "Milan Skriniar",
+        "name": "什克里尼亚尔",
+        "position": "CB",
+        "age": 26,
+        "ca": 87
+      },
+      {
+        "id": "real-stefan-de-vrij",
+        "english": "Stefan de Vrij",
+        "name": "德弗赖",
+        "position": "CB",
+        "age": 29,
+        "ca": 88
+      },
+      {
+        "id": "real-alessandro-bastoni",
+        "english": "Alessandro Bastoni",
+        "name": "巴斯托尼",
+        "position": "CB",
+        "age": 22,
+        "ca": 84
+      },
+      {
+        "id": "real-andrea-ranocchia",
+        "english": "Andrea Ranocchia",
+        "name": "拉诺基亚",
+        "position": "CB",
+        "age": 33,
+        "ca": 76
+      },
+      {
+        "id": "real-danilo-d-ambrosio",
+        "english": "Danilo D'Ambrosio",
+        "name": "丹布罗西奥",
+        "position": "CB",
+        "age": 32,
+        "ca": 78
+      },
+      {
+        "id": "real-aleksandar-kolarov",
+        "english": "Aleksandar Kolarov",
+        "name": "科拉罗夫",
+        "position": "LB",
+        "age": 35,
+        "ca": 78
+      },
+      {
+        "id": "real-achraf-hakimi",
+        "english": "Achraf Hakimi",
+        "name": "阿什拉夫",
+        "position": "RB",
+        "age": 22,
+        "ca": 88
+      },
+      {
+        "id": "real-matteo-darmian",
+        "english": "Matteo Darmian",
+        "name": "达米安",
+        "position": "RB",
+        "age": 31,
+        "ca": 80
+      },
+      {
+        "id": "real-ivan-perisic",
+        "english": "Ivan Perisic",
+        "name": "佩里西奇",
+        "position": "LW",
+        "age": 32,
+        "ca": 85
+      },
+      {
+        "id": "real-ashley-young",
+        "english": "Ashley Young",
+        "name": "阿什利·扬",
+        "position": "LB",
+        "age": 35,
+        "ca": 78
+      },
+      {
+        "id": "real-marcelo-brozovic",
+        "english": "Marcelo Brozovic",
+        "name": "布罗佐维奇",
+        "position": "DM",
+        "age": 28,
+        "ca": 87
+      },
+      {
+        "id": "real-nicolo-barella",
+        "english": "Nicolo Barella",
+        "name": "巴雷拉",
+        "position": "CM",
+        "age": 24,
+        "ca": 88
+      },
+      {
+        "id": "real-christian-eriksen",
+        "english": "Christian Eriksen",
+        "name": "埃里克森",
+        "position": "AM",
+        "age": 29,
+        "ca": 86
+      },
+      {
+        "id": "real-arturo-vidal",
+        "english": "Arturo Vidal",
+        "name": "比达尔",
+        "position": "CM",
+        "age": 34,
+        "ca": 83
+      },
+      {
+        "id": "real-roberto-gagliardini",
+        "english": "Roberto Gagliardini",
+        "name": "加利亚尔迪尼",
+        "position": "CM",
+        "age": 27,
+        "ca": 77
+      },
+      {
+        "id": "real-stefano-sensi",
+        "english": "Stefano Sensi",
+        "name": "森西",
+        "position": "CM",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-matias-vecino",
+        "english": "Matias Vecino",
+        "name": "贝西诺",
+        "position": "CM",
+        "age": 29,
+        "ca": 78
+      },
+      {
+        "id": "real-romelu-lukaku",
+        "english": "Romelu Lukaku",
+        "name": "卢卡库",
+        "position": "ST",
+        "age": 28,
+        "ca": 92
+      },
+      {
+        "id": "real-lautaro-martinez",
+        "english": "Lautaro Martinez",
+        "name": "劳塔罗·马丁内斯",
+        "position": "ST",
+        "age": 23,
+        "ca": 87
+      },
+      {
+        "id": "real-alexis-sanchez",
+        "english": "Alexis Sanchez",
+        "name": "亚历克西斯·桑切斯",
+        "position": "ST",
+        "age": 32,
+        "ca": 84
+      },
+      {
+        "id": "real-andrea-pinamonti",
+        "english": "Andrea Pinamonti",
+        "name": "皮纳蒙蒂",
+        "position": "ST",
+        "age": 22,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "i1",
+    "name": "AC米兰",
+    "coach": "皮奥利",
+    "cash": 90000000,
+    "budget": 45000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-gianluigi-donnarumma",
+        "english": "Gianluigi Donnarumma",
+        "name": "多纳鲁马",
+        "position": "GK",
+        "age": 22,
+        "ca": 89
+      },
+      {
+        "id": "real-ciprian-tatarusanu",
+        "english": "Ciprian Tatarusanu",
+        "name": "塔塔鲁萨努",
+        "position": "GK",
+        "age": 35,
+        "ca": 74
+      },
+      {
+        "id": "real-antonio-donnarumma",
+        "english": "Antonio Donnarumma",
+        "name": "安东尼奥·多纳鲁马",
+        "position": "GK",
+        "age": 30,
+        "ca": 68
+      },
+      {
+        "id": "real-davide-calabria",
+        "english": "Davide Calabria",
+        "name": "卡拉布里亚",
+        "position": "RB",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-diogo-dalot",
+        "english": "Diogo Dalot",
+        "name": "达洛特",
+        "position": "RB",
+        "age": 22,
+        "ca": 76
+      },
+      {
+        "id": "real-simon-kjaer",
+        "english": "Simon Kjaer",
+        "name": "克亚尔",
+        "position": "CB",
+        "age": 32,
+        "ca": 84
+      },
+      {
+        "id": "real-alessio-romagnoli",
+        "english": "Alessio Romagnoli",
+        "name": "罗马尼奥利",
+        "position": "CB",
+        "age": 26,
+        "ca": 82
+      },
+      {
+        "id": "real-fikayo-tomori",
+        "english": "Fikayo Tomori",
+        "name": "托莫里",
+        "position": "CB",
+        "age": 23,
+        "ca": 82
+      },
+      {
+        "id": "real-matteo-gabbia",
+        "english": "Matteo Gabbia",
+        "name": "加比亚",
+        "position": "CB",
+        "age": 21,
+        "ca": 73
+      },
+      {
+        "id": "real-theo-hernandez",
+        "english": "Theo Hernandez",
+        "name": "特奥·埃尔南德斯",
+        "position": "LB",
+        "age": 23,
+        "ca": 88
+      },
+      {
+        "id": "real-franck-kessie",
+        "english": "Franck Kessie",
+        "name": "凯西",
+        "position": "CM",
+        "age": 24,
+        "ca": 87
+      },
+      {
+        "id": "real-ismael-bennacer",
+        "english": "Ismael Bennacer",
+        "name": "本纳塞尔",
+        "position": "DM",
+        "age": 23,
+        "ca": 83
+      },
+      {
+        "id": "real-sandro-tonali",
+        "english": "Sandro Tonali",
+        "name": "托纳利",
+        "position": "CM",
+        "age": 21,
+        "ca": 80
+      },
+      {
+        "id": "real-soualiho-meite",
+        "english": "Soualiho Meite",
+        "name": "梅特",
+        "position": "CM",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-hakan-calhanoglu",
+        "english": "Hakan Calhanoglu",
+        "name": "恰尔汗奥卢",
+        "position": "AM",
+        "age": 27,
+        "ca": 85
+      },
+      {
+        "id": "real-brahim-diaz",
+        "english": "Brahim Diaz",
+        "name": "布拉欣·迪亚斯",
+        "position": "AM",
+        "age": 21,
+        "ca": 79
+      },
+      {
+        "id": "real-alexis-saelemaekers",
+        "english": "Alexis Saelemaekers",
+        "name": "萨勒马克尔斯",
+        "position": "RW",
+        "age": 21,
+        "ca": 78
+      },
+      {
+        "id": "real-samu-castillejo",
+        "english": "Samu Castillejo",
+        "name": "卡斯蒂列霍",
+        "position": "RW",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-ante-rebic",
+        "english": "Ante Rebic",
+        "name": "雷比奇",
+        "position": "LW",
+        "age": 27,
+        "ca": 83
+      },
+      {
+        "id": "real-rafael-leao",
+        "english": "Rafael Leao",
+        "name": "拉斐尔·莱奥",
+        "position": "LW",
+        "age": 21,
+        "ca": 81
+      },
+      {
+        "id": "real-jens-petter-hauge",
+        "english": "Jens Petter Hauge",
+        "name": "海于格",
+        "position": "LW",
+        "age": 21,
+        "ca": 74
+      },
+      {
+        "id": "real-zlatan-ibrahimovic",
+        "english": "Zlatan Ibrahimovic",
+        "name": "伊布拉希莫维奇",
+        "position": "ST",
+        "age": 39,
+        "ca": 88
+      },
+      {
+        "id": "real-mario-mandzukic",
+        "english": "Mario Mandzukic",
+        "name": "曼朱基奇",
+        "position": "ST",
+        "age": 35,
+        "ca": 76
+      }
+    ]
+  },
+  {
+    "id": "i2",
+    "name": "亚特兰大",
+    "coach": "加斯佩里尼",
+    "cash": 75000000,
+    "budget": 36000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-pierluigi-gollini",
+        "english": "Pierluigi Gollini",
+        "name": "戈利尼",
+        "position": "GK",
+        "age": 26,
+        "ca": 81
+      },
+      {
+        "id": "real-marco-sportiello",
+        "english": "Marco Sportiello",
+        "name": "斯波尔蒂耶洛",
+        "position": "GK",
+        "age": 29,
+        "ca": 75
+      },
+      {
+        "id": "real-cristian-romero",
+        "english": "Cristian Romero",
+        "name": "克里斯蒂安·罗梅罗",
+        "position": "CB",
+        "age": 23,
+        "ca": 85
+      },
+      {
+        "id": "real-rafael-toloi",
+        "english": "Rafael Toloi",
+        "name": "托洛伊",
+        "position": "CB",
+        "age": 30,
+        "ca": 82
+      },
+      {
+        "id": "real-berat-djimsiti",
+        "english": "Berat Djimsiti",
+        "name": "吉姆西蒂",
+        "position": "CB",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-jose-luis-palomino",
+        "english": "Jose Luis Palomino",
+        "name": "帕洛米诺",
+        "position": "CB",
+        "age": 31,
+        "ca": 80
+      },
+      {
+        "id": "real-mattia-caldara",
+        "english": "Mattia Caldara",
+        "name": "卡尔达拉",
+        "position": "CB",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-bosko-sutalo",
+        "english": "Bosko Sutalo",
+        "name": "博什科·苏塔洛",
+        "position": "CB",
+        "age": 21,
+        "ca": 71
+      },
+      {
+        "id": "real-hans-hateboer",
+        "english": "Hans Hateboer",
+        "name": "哈特鲍尔",
+        "position": "RB",
+        "age": 27,
+        "ca": 81
+      },
+      {
+        "id": "real-joakim-maehle",
+        "english": "Joakim Maehle",
+        "name": "迈赫勒",
+        "position": "RB",
+        "age": 24,
+        "ca": 80
+      },
+      {
+        "id": "real-robin-gosens",
+        "english": "Robin Gosens",
+        "name": "戈森斯",
+        "position": "LB",
+        "age": 26,
+        "ca": 86
+      },
+      {
+        "id": "real-matteo-ruggeri",
+        "english": "Matteo Ruggeri",
+        "name": "鲁杰里",
+        "position": "LB",
+        "age": 18,
+        "ca": 68
+      },
+      {
+        "id": "real-remo-freuler",
+        "english": "Remo Freuler",
+        "name": "弗罗伊勒",
+        "position": "CM",
+        "age": 29,
+        "ca": 84
+      },
+      {
+        "id": "real-marten-de-roon",
+        "english": "Marten de Roon",
+        "name": "德容恩",
+        "position": "DM",
+        "age": 30,
+        "ca": 84
+      },
+      {
+        "id": "real-mario-pasalic",
+        "english": "Mario Pasalic",
+        "name": "帕萨利奇",
+        "position": "AM",
+        "age": 26,
+        "ca": 82
+      },
+      {
+        "id": "real-matteo-pessina",
+        "english": "Matteo Pessina",
+        "name": "佩西纳",
+        "position": "CM",
+        "age": 24,
+        "ca": 82
+      },
+      {
+        "id": "real-ruslan-malinovskyi",
+        "english": "Ruslan Malinovskyi",
+        "name": "马利诺夫斯基",
+        "position": "AM",
+        "age": 28,
+        "ca": 85
+      },
+      {
+        "id": "real-aleksei-miranchuk",
+        "english": "Aleksei Miranchuk",
+        "name": "米兰丘克",
+        "position": "AM",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-josip-ilicic",
+        "english": "Josip Ilicic",
+        "name": "伊利契奇",
+        "position": "RW",
+        "age": 33,
+        "ca": 86
+      },
+      {
+        "id": "real-duvan-zapata",
+        "english": "Duvan Zapata",
+        "name": "杜万·萨帕塔",
+        "position": "ST",
+        "age": 30,
+        "ca": 87
+      },
+      {
+        "id": "real-luis-muriel",
+        "english": "Luis Muriel",
+        "name": "穆里尔",
+        "position": "ST",
+        "age": 30,
+        "ca": 86
+      },
+      {
+        "id": "real-sam-lammers",
+        "english": "Sam Lammers",
+        "name": "拉默斯",
+        "position": "ST",
+        "age": 24,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "i3",
+    "name": "尤文图斯",
+    "coach": "阿莱格里",
+    "cash": 130000000,
+    "budget": 65000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-wojciech-szczesny",
+        "english": "Wojciech Szczesny",
+        "name": "什琴斯尼",
+        "position": "GK",
+        "age": 31,
+        "ca": 87
+      },
+      {
+        "id": "real-gianluigi-buffon",
+        "english": "Gianluigi Buffon",
+        "name": "布冯",
+        "position": "GK",
+        "age": 43,
+        "ca": 80
+      },
+      {
+        "id": "real-carlo-pinsoglio",
+        "english": "Carlo Pinsoglio",
+        "name": "平索利奥",
+        "position": "GK",
+        "age": 31,
+        "ca": 68
+      },
+      {
+        "id": "real-leonardo-bonucci",
+        "english": "Leonardo Bonucci",
+        "name": "博努奇",
+        "position": "CB",
+        "age": 34,
+        "ca": 87
+      },
+      {
+        "id": "real-giorgio-chiellini",
+        "english": "Giorgio Chiellini",
+        "name": "基耶利尼",
+        "position": "CB",
+        "age": 36,
+        "ca": 88
+      },
+      {
+        "id": "real-matthijs-de-ligt",
+        "english": "Matthijs de Ligt",
+        "name": "德利赫特",
+        "position": "CB",
+        "age": 21,
+        "ca": 87
+      },
+      {
+        "id": "real-merih-demiral",
+        "english": "Merih Demiral",
+        "name": "德米拉尔",
+        "position": "CB",
+        "age": 23,
+        "ca": 81
+      },
+      {
+        "id": "real-danilo-luiz",
+        "english": "Danilo Luiz",
+        "name": "达尼洛",
+        "position": "RB",
+        "age": 29,
+        "ca": 83
+      },
+      {
+        "id": "real-juan-cuadrado",
+        "english": "Juan Cuadrado",
+        "name": "夸德拉多",
+        "position": "RB",
+        "age": 33,
+        "ca": 86
+      },
+      {
+        "id": "real-alex-sandro",
+        "english": "Alex Sandro",
+        "name": "阿莱士·桑德罗",
+        "position": "LB",
+        "age": 30,
+        "ca": 84
+      },
+      {
+        "id": "real-gianluca-frabotta",
+        "english": "Gianluca Frabotta",
+        "name": "弗拉博塔",
+        "position": "LB",
+        "age": 21,
+        "ca": 72
+      },
+      {
+        "id": "real-rodrigo-bentancur",
+        "english": "Rodrigo Bentancur",
+        "name": "本坦库尔",
+        "position": "CM",
+        "age": 23,
+        "ca": 84
+      },
+      {
+        "id": "real-adrien-rabiot",
+        "english": "Adrien Rabiot",
+        "name": "拉比奥",
+        "position": "CM",
+        "age": 26,
+        "ca": 83
+      },
+      {
+        "id": "real-arthur-melo",
+        "english": "Arthur Melo",
+        "name": "阿图尔",
+        "position": "CM",
+        "age": 24,
+        "ca": 82
+      },
+      {
+        "id": "real-weston-mckennie",
+        "english": "Weston McKennie",
+        "name": "麦肯尼",
+        "position": "CM",
+        "age": 22,
+        "ca": 82
+      },
+      {
+        "id": "real-aaron-ramsey",
+        "english": "Aaron Ramsey",
+        "name": "拉姆塞",
+        "position": "AM",
+        "age": 30,
+        "ca": 82
+      },
+      {
+        "id": "real-federico-bernardeschi",
+        "english": "Federico Bernardeschi",
+        "name": "贝尔纳代斯基",
+        "position": "RW",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-federico-chiesa",
+        "english": "Federico Chiesa",
+        "name": "费德里科·基耶萨",
+        "position": "RW",
+        "age": 23,
+        "ca": 88
+      },
+      {
+        "id": "real-dejan-kulusevski",
+        "english": "Dejan Kulusevski",
+        "name": "库卢塞夫斯基",
+        "position": "RW",
+        "age": 21,
+        "ca": 82
+      },
+      {
+        "id": "real-paulo-dybala",
+        "english": "Paulo Dybala",
+        "name": "迪巴拉",
+        "position": "AM",
+        "age": 27,
+        "ca": 89
+      },
+      {
+        "id": "real-alvaro-morata",
+        "english": "Alvaro Morata",
+        "name": "莫拉塔",
+        "position": "ST",
+        "age": 28,
+        "ca": 86
+      },
+      {
+        "id": "real-cristiano-ronaldo",
+        "english": "Cristiano Ronaldo",
+        "name": "克里斯蒂亚诺·罗纳尔多",
+        "position": "ST",
+        "age": 36,
+        "ca": 96
+      },
+      {
+        "id": "real-radu-dragusin",
+        "english": "Radu Dragusin",
+        "name": "德拉古辛",
+        "position": "CB",
+        "age": 19,
+        "ca": 67
+      }
+    ]
+  },
+  {
+    "id": "i4",
+    "name": "那不勒斯",
+    "coach": "斯帕莱蒂",
+    "cash": 100000000,
+    "budget": 48000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-david-ospina",
+        "english": "David Ospina",
+        "name": "奥斯皮纳",
+        "position": "GK",
+        "age": 32,
+        "ca": 82
+      },
+      {
+        "id": "real-alex-meret",
+        "english": "Alex Meret",
+        "name": "梅雷特",
+        "position": "GK",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-nikita-contini",
+        "english": "Nikita Contini",
+        "name": "孔蒂尼",
+        "position": "GK",
+        "age": 25,
+        "ca": 67
+      },
+      {
+        "id": "real-kalidou-koulibaly",
+        "english": "Kalidou Koulibaly",
+        "name": "库利巴利",
+        "position": "CB",
+        "age": 29,
+        "ca": 89
+      },
+      {
+        "id": "real-kostas-manolas",
+        "english": "Kostas Manolas",
+        "name": "马诺拉斯",
+        "position": "CB",
+        "age": 29,
+        "ca": 84
+      },
+      {
+        "id": "real-amir-rrahmani",
+        "english": "Amir Rrahmani",
+        "name": "拉赫马尼",
+        "position": "CB",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-nikola-maksimovic",
+        "english": "Nikola Maksimovic",
+        "name": "尼科拉·马克西莫维奇",
+        "position": "CB",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-giovanni-di-lorenzo",
+        "english": "Giovanni Di Lorenzo",
+        "name": "迪洛伦佐",
+        "position": "RB",
+        "age": 27,
+        "ca": 84
+      },
+      {
+        "id": "real-elseid-hysaj",
+        "english": "Elseid Hysaj",
+        "name": "希萨伊",
+        "position": "RB",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-mario-rui",
+        "english": "Mario Rui",
+        "name": "马里奥·鲁伊",
+        "position": "LB",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-faouzi-ghoulam",
+        "english": "Faouzi Ghoulam",
+        "name": "古拉姆",
+        "position": "LB",
+        "age": 30,
+        "ca": 76
+      },
+      {
+        "id": "real-diego-demme",
+        "english": "Diego Demme",
+        "name": "德姆",
+        "position": "DM",
+        "age": 29,
+        "ca": 81
+      },
+      {
+        "id": "real-tiemoue-bakayoko",
+        "english": "Tiemoue Bakayoko",
+        "name": "巴卡约科",
+        "position": "DM",
+        "age": 26,
+        "ca": 82
+      },
+      {
+        "id": "real-fabian-ruiz",
+        "english": "Fabian Ruiz",
+        "name": "法比安·鲁伊斯",
+        "position": "CM",
+        "age": 25,
+        "ca": 87
+      },
+      {
+        "id": "real-piotr-zielinski",
+        "english": "Piotr Zielinski",
+        "name": "泽林斯基",
+        "position": "CM",
+        "age": 27,
+        "ca": 87
+      },
+      {
+        "id": "real-eljif-elmas",
+        "english": "Eljif Elmas",
+        "name": "埃尔马斯",
+        "position": "CM",
+        "age": 21,
+        "ca": 78
+      },
+      {
+        "id": "real-lorenzo-insigne",
+        "english": "Lorenzo Insigne",
+        "name": "因西涅",
+        "position": "LW",
+        "age": 29,
+        "ca": 90
+      },
+      {
+        "id": "real-matteo-politano",
+        "english": "Matteo Politano",
+        "name": "波利塔诺",
+        "position": "RW",
+        "age": 27,
+        "ca": 83
+      },
+      {
+        "id": "real-hirving-lozano",
+        "english": "Hirving Lozano",
+        "name": "洛萨诺",
+        "position": "RW",
+        "age": 25,
+        "ca": 84
+      },
+      {
+        "id": "real-dries-mertens",
+        "english": "Dries Mertens",
+        "name": "默滕斯",
+        "position": "ST",
+        "age": 34,
+        "ca": 86
+      },
+      {
+        "id": "real-victor-osimhen",
+        "english": "Victor Osimhen",
+        "name": "奥斯梅恩",
+        "position": "ST",
+        "age": 22,
+        "ca": 84
+      },
+      {
+        "id": "real-andrea-petagna",
+        "english": "Andrea Petagna",
+        "name": "佩塔尼亚",
+        "position": "ST",
+        "age": 25,
+        "ca": 78
+      }
+    ]
+  },
+  {
+    "id": "i5",
+    "name": "拉齐奥",
+    "coach": "暂缺（因扎吉离任）",
+    "cash": 70000000,
+    "budget": 32000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-thomas-strakosha",
+        "english": "Thomas Strakosha",
+        "name": "斯特拉科沙",
+        "position": "GK",
+        "age": 26,
+        "ca": 82
+      },
+      {
+        "id": "real-pepe-reina",
+        "english": "Pepe Reina",
+        "name": "佩佩·雷纳",
+        "position": "GK",
+        "age": 38,
+        "ca": 80
+      },
+      {
+        "id": "real-francesco-acerbi",
+        "english": "Francesco Acerbi",
+        "name": "阿切尔比",
+        "position": "CB",
+        "age": 33,
+        "ca": 86
+      },
+      {
+        "id": "real-luiz-felipe",
+        "english": "Luiz Felipe",
+        "name": "路易斯·费利佩",
+        "position": "CB",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-stefan-radu",
+        "english": "Stefan Radu",
+        "name": "斯特凡·拉杜",
+        "position": "CB",
+        "age": 34,
+        "ca": 79
+      },
+      {
+        "id": "real-patric",
+        "english": "Patric",
+        "name": "帕特里克",
+        "position": "CB",
+        "age": 28,
+        "ca": 75
+      },
+      {
+        "id": "real-wesley-hoedt",
+        "english": "Wesley Hoedt",
+        "name": "霍特",
+        "position": "CB",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-mateo-musacchio",
+        "english": "Mateo Musacchio",
+        "name": "穆萨基奥",
+        "position": "CB",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-manuel-lazzari",
+        "english": "Manuel Lazzari",
+        "name": "拉扎里",
+        "position": "RB",
+        "age": 27,
+        "ca": 83
+      },
+      {
+        "id": "real-adam-marusic",
+        "english": "Adam Marusic",
+        "name": "马鲁西奇",
+        "position": "RB",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-mohamed-fares",
+        "english": "Mohamed Fares",
+        "name": "法雷斯",
+        "position": "LB",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-senad-lulic",
+        "english": "Senad Lulic",
+        "name": "卢利奇",
+        "position": "LB",
+        "age": 35,
+        "ca": 75
+      },
+      {
+        "id": "real-lucas-leiva",
+        "english": "Lucas Leiva",
+        "name": "卢卡斯·雷瓦",
+        "position": "DM",
+        "age": 34,
+        "ca": 82
+      },
+      {
+        "id": "real-sergej-milinkovic-savic",
+        "english": "Sergej Milinkovic-Savic",
+        "name": "米林科维奇-萨维奇",
+        "position": "CM",
+        "age": 26,
+        "ca": 89
+      },
+      {
+        "id": "real-luis-alberto",
+        "english": "Luis Alberto",
+        "name": "路易斯·阿尔贝托",
+        "position": "AM",
+        "age": 28,
+        "ca": 88
+      },
+      {
+        "id": "real-jean-daniel-akpa-akpro",
+        "english": "Jean-Daniel Akpa Akpro",
+        "name": "阿克帕·阿克普罗",
+        "position": "CM",
+        "age": 28,
+        "ca": 75
+      },
+      {
+        "id": "real-danilo-cataldi",
+        "english": "Danilo Cataldi",
+        "name": "卡塔尔迪",
+        "position": "CM",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-andreas-pereira",
+        "english": "Andreas Pereira",
+        "name": "安德烈亚斯·佩雷拉",
+        "position": "AM",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-joaquin-correa",
+        "english": "Joaquin Correa",
+        "name": "华金·科雷亚",
+        "position": "ST",
+        "age": 26,
+        "ca": 85
+      },
+      {
+        "id": "real-ciro-immobile",
+        "english": "Ciro Immobile",
+        "name": "因莫比莱",
+        "position": "ST",
+        "age": 31,
+        "ca": 91
+      },
+      {
+        "id": "real-felipe-caicedo",
+        "english": "Felipe Caicedo",
+        "name": "凯塞多",
+        "position": "ST",
+        "age": 32,
+        "ca": 79
+      },
+      {
+        "id": "real-vedat-muriqi",
+        "english": "Vedat Muriqi",
+        "name": "穆里奇",
+        "position": "ST",
+        "age": 27,
+        "ca": 76
+      }
+    ]
+  },
+  {
+    "id": "i6",
+    "name": "罗马",
+    "coach": "丰塞卡（穆里尼奥已确定接任）",
+    "cash": 80000000,
+    "budget": 40000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-pau-lopez",
+        "english": "Pau Lopez",
+        "name": "保·洛佩斯",
+        "position": "GK",
+        "age": 26,
+        "ca": 80
+      },
+      {
+        "id": "real-antonio-mirante",
+        "english": "Antonio Mirante",
+        "name": "米兰特",
+        "position": "GK",
+        "age": 37,
+        "ca": 75
+      },
+      {
+        "id": "real-daniel-fuzato",
+        "english": "Daniel Fuzato",
+        "name": "富扎托",
+        "position": "GK",
+        "age": 23,
+        "ca": 69
+      },
+      {
+        "id": "real-gianluca-mancini",
+        "english": "Gianluca Mancini",
+        "name": "詹卢卡·曼奇尼",
+        "position": "CB",
+        "age": 25,
+        "ca": 83
+      },
+      {
+        "id": "real-chris-smalling",
+        "english": "Chris Smalling",
+        "name": "斯莫林",
+        "position": "CB",
+        "age": 31,
+        "ca": 83
+      },
+      {
+        "id": "real-roger-ibanez",
+        "english": "Roger Ibanez",
+        "name": "伊巴涅斯",
+        "position": "CB",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-marash-kumbulla",
+        "english": "Marash Kumbulla",
+        "name": "库穆布拉",
+        "position": "CB",
+        "age": 21,
+        "ca": 78
+      },
+      {
+        "id": "real-federico-fazio",
+        "english": "Federico Fazio",
+        "name": "法齐奥",
+        "position": "CB",
+        "age": 34,
+        "ca": 75
+      },
+      {
+        "id": "real-rick-karsdorp",
+        "english": "Rick Karsdorp",
+        "name": "卡尔斯多普",
+        "position": "RB",
+        "age": 26,
+        "ca": 81
+      },
+      {
+        "id": "real-bruno-peres",
+        "english": "Bruno Peres",
+        "name": "布鲁诺·佩雷斯",
+        "position": "RB",
+        "age": 31,
+        "ca": 77
+      },
+      {
+        "id": "real-leonardo-spinazzola",
+        "english": "Leonardo Spinazzola",
+        "name": "斯皮纳佐拉",
+        "position": "LB",
+        "age": 28,
+        "ca": 85
+      },
+      {
+        "id": "real-riccardo-calafiori",
+        "english": "Riccardo Calafiori",
+        "name": "卡拉菲奥里",
+        "position": "LB",
+        "age": 19,
+        "ca": 70
+      },
+      {
+        "id": "real-davide-santon",
+        "english": "Davide Santon",
+        "name": "桑顿",
+        "position": "LB",
+        "age": 30,
+        "ca": 74
+      },
+      {
+        "id": "real-jordan-veretout",
+        "english": "Jordan Veretout",
+        "name": "韦勒图",
+        "position": "CM",
+        "age": 28,
+        "ca": 84
+      },
+      {
+        "id": "real-bryan-cristante",
+        "english": "Bryan Cristante",
+        "name": "克里斯坦特",
+        "position": "DM",
+        "age": 26,
+        "ca": 81
+      },
+      {
+        "id": "real-gonzalo-villar",
+        "english": "Gonzalo Villar",
+        "name": "贡萨洛·比利亚尔",
+        "position": "CM",
+        "age": 23,
+        "ca": 79
+      },
+      {
+        "id": "real-amadou-diawara",
+        "english": "Amadou Diawara",
+        "name": "迪亚瓦拉",
+        "position": "DM",
+        "age": 23,
+        "ca": 78
+      },
+      {
+        "id": "real-lorenzo-pellegrini",
+        "english": "Lorenzo Pellegrini",
+        "name": "洛伦佐·佩莱格里尼",
+        "position": "AM",
+        "age": 24,
+        "ca": 85
+      },
+      {
+        "id": "real-nicolo-zaniolo",
+        "english": "Nicolo Zaniolo",
+        "name": "扎尼奥洛",
+        "position": "AM",
+        "age": 21,
+        "ca": 82
+      },
+      {
+        "id": "real-henrikh-mkhitaryan",
+        "english": "Henrikh Mkhitaryan",
+        "name": "姆希塔良",
+        "position": "AM",
+        "age": 32,
+        "ca": 86
+      },
+      {
+        "id": "real-pedro-rodriguez",
+        "english": "Pedro Rodriguez",
+        "name": "佩德罗",
+        "position": "RW",
+        "age": 33,
+        "ca": 82
+      },
+      {
+        "id": "real-carles-perez",
+        "english": "Carles Perez",
+        "name": "卡莱斯·佩雷斯",
+        "position": "RW",
+        "age": 23,
+        "ca": 76
+      },
+      {
+        "id": "real-edin-dzeko",
+        "english": "Edin Dzeko",
+        "name": "哲科",
+        "position": "ST",
+        "age": 35,
+        "ca": 86
+      },
+      {
+        "id": "real-borja-mayoral",
+        "english": "Borja Mayoral",
+        "name": "马约拉尔",
+        "position": "ST",
+        "age": 24,
+        "ca": 80
+      }
+    ]
+  },
+  {
+    "id": "i7",
+    "name": "萨索洛",
+    "coach": "暂缺（德泽尔比离任）",
+    "cash": 52000000,
+    "budget": 25000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-andrea-consigli",
+        "english": "Andrea Consigli",
+        "name": "孔西利",
+        "position": "GK",
+        "age": 34,
+        "ca": 80
+      },
+      {
+        "id": "real-gianluca-pegolo",
+        "english": "Gianluca Pegolo",
+        "name": "佩戈洛",
+        "position": "GK",
+        "age": 40,
+        "ca": 67
+      },
+      {
+        "id": "real-marlon-santos",
+        "english": "Marlon Santos",
+        "name": "马龙",
+        "position": "CB",
+        "age": 25,
+        "ca": 78
+      },
+      {
+        "id": "real-gian-marco-ferrari",
+        "english": "Gian Marco Ferrari",
+        "name": "詹马尔科·费拉里",
+        "position": "CB",
+        "age": 29,
+        "ca": 80
+      },
+      {
+        "id": "real-vlad-chiriches",
+        "english": "Vlad Chiriches",
+        "name": "基里凯什",
+        "position": "CB",
+        "age": 31,
+        "ca": 77
+      },
+      {
+        "id": "real-kaan-ayhan",
+        "english": "Kaan Ayhan",
+        "name": "艾汉",
+        "position": "CB",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-jeremy-toljan",
+        "english": "Jeremy Toljan",
+        "name": "托利安",
+        "position": "RB",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-mert-muldur",
+        "english": "Mert Muldur",
+        "name": "米尔迪尔",
+        "position": "RB",
+        "age": 22,
+        "ca": 77
+      },
+      {
+        "id": "real-rogerio",
+        "english": "Rogerio",
+        "name": "罗热里奥",
+        "position": "LB",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-giorgos-kyriakopoulos",
+        "english": "Giorgos Kyriakopoulos",
+        "name": "基里亚科普洛斯",
+        "position": "LB",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-manuel-locatelli",
+        "english": "Manuel Locatelli",
+        "name": "洛卡特利",
+        "position": "DM",
+        "age": 23,
+        "ca": 86
+      },
+      {
+        "id": "real-maxime-lopez",
+        "english": "Maxime Lopez",
+        "name": "马克西姆·洛佩斯",
+        "position": "CM",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-pedro-obiang",
+        "english": "Pedro Obiang",
+        "name": "奥比昂",
+        "position": "DM",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-francesco-magnanelli",
+        "english": "Francesco Magnanelli",
+        "name": "马尼亚内利",
+        "position": "DM",
+        "age": 36,
+        "ca": 73
+      },
+      {
+        "id": "real-hamed-junior-traore",
+        "english": "Hamed Junior Traore",
+        "name": "哈梅德·特拉奥雷",
+        "position": "AM",
+        "age": 21,
+        "ca": 79
+      },
+      {
+        "id": "real-filip-djuricic",
+        "english": "Filip Djuricic",
+        "name": "久里契奇",
+        "position": "AM",
+        "age": 29,
+        "ca": 81
+      },
+      {
+        "id": "real-domenico-berardi",
+        "english": "Domenico Berardi",
+        "name": "贝拉尔迪",
+        "position": "RW",
+        "age": 26,
+        "ca": 88
+      },
+      {
+        "id": "real-jeremie-boga",
+        "english": "Jeremie Boga",
+        "name": "博加",
+        "position": "LW",
+        "age": 24,
+        "ca": 83
+      },
+      {
+        "id": "real-lukas-haraslin",
+        "english": "Lukas Haraslin",
+        "name": "哈拉斯林",
+        "position": "LW",
+        "age": 25,
+        "ca": 75
+      },
+      {
+        "id": "real-giacomo-raspadori",
+        "english": "Giacomo Raspadori",
+        "name": "拉斯帕多里",
+        "position": "ST",
+        "age": 21,
+        "ca": 80
+      },
+      {
+        "id": "real-francesco-caputo",
+        "english": "Francesco Caputo",
+        "name": "卡普托",
+        "position": "ST",
+        "age": 33,
+        "ca": 83
+      },
+      {
+        "id": "real-gregoire-defrel",
+        "english": "Gregoire Defrel",
+        "name": "德弗雷尔",
+        "position": "ST",
+        "age": 29,
+        "ca": 77
+      }
+    ]
+  },
+  {
+    "id": "i8",
+    "name": "桑普多利亚",
+    "coach": "暂缺（拉涅利离任）",
+    "cash": 40000000,
+    "budget": 18000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-emil-audero",
+        "english": "Emil Audero",
+        "name": "奥代罗",
+        "position": "GK",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-nicola-ravaglia",
+        "english": "Nicola Ravaglia",
+        "name": "拉瓦利亚",
+        "position": "GK",
+        "age": 32,
+        "ca": 68
+      },
+      {
+        "id": "real-omar-colley",
+        "english": "Omar Colley",
+        "name": "奥马尔·科利",
+        "position": "CB",
+        "age": 28,
+        "ca": 79
+      },
+      {
+        "id": "real-maya-yoshida",
+        "english": "Maya Yoshida",
+        "name": "吉田麻也",
+        "position": "CB",
+        "age": 32,
+        "ca": 79
+      },
+      {
+        "id": "real-lorenzo-tonelli",
+        "english": "Lorenzo Tonelli",
+        "name": "托内利",
+        "position": "CB",
+        "age": 31,
+        "ca": 76
+      },
+      {
+        "id": "real-alex-ferrari",
+        "english": "Alex Ferrari",
+        "name": "亚历克斯·费拉里",
+        "position": "CB",
+        "age": 26,
+        "ca": 75
+      },
+      {
+        "id": "real-bartosz-bereszynski",
+        "english": "Bartosz Bereszynski",
+        "name": "贝雷申斯基",
+        "position": "RB",
+        "age": 28,
+        "ca": 78
+      },
+      {
+        "id": "real-tommaso-augello",
+        "english": "Tommaso Augello",
+        "name": "奥杰洛",
+        "position": "LB",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-vasco-regini",
+        "english": "Vasco Regini",
+        "name": "雷吉尼",
+        "position": "LB",
+        "age": 30,
+        "ca": 71
+      },
+      {
+        "id": "real-morten-thorsby",
+        "english": "Morten Thorsby",
+        "name": "索尔斯比",
+        "position": "CM",
+        "age": 25,
+        "ca": 80
+      },
+      {
+        "id": "real-albin-ekdal",
+        "english": "Albin Ekdal",
+        "name": "埃克达尔",
+        "position": "CM",
+        "age": 31,
+        "ca": 79
+      },
+      {
+        "id": "real-adrien-silva",
+        "english": "Adrien Silva",
+        "name": "阿德里恩·席尔瓦",
+        "position": "CM",
+        "age": 32,
+        "ca": 78
+      },
+      {
+        "id": "real-jakub-jankto",
+        "english": "Jakub Jankto",
+        "name": "扬克托",
+        "position": "CM",
+        "age": 25,
+        "ca": 81
+      },
+      {
+        "id": "real-mikkel-damsgaard",
+        "english": "Mikkel Damsgaard",
+        "name": "达姆斯高",
+        "position": "LW",
+        "age": 20,
+        "ca": 80
+      },
+      {
+        "id": "real-antonio-candreva",
+        "english": "Antonio Candreva",
+        "name": "坎德雷瓦",
+        "position": "RW",
+        "age": 34,
+        "ca": 83
+      },
+      {
+        "id": "real-valerio-verre",
+        "english": "Valerio Verre",
+        "name": "韦雷",
+        "position": "AM",
+        "age": 27,
+        "ca": 77
+      },
+      {
+        "id": "real-keita-balde",
+        "english": "Keita Balde",
+        "name": "凯塔·巴尔德",
+        "position": "LW",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-fabio-quagliarella",
+        "english": "Fabio Quagliarella",
+        "name": "夸利亚雷拉",
+        "position": "ST",
+        "age": 38,
+        "ca": 82
+      },
+      {
+        "id": "real-manolo-gabbiadini",
+        "english": "Manolo Gabbiadini",
+        "name": "加比亚迪尼",
+        "position": "ST",
+        "age": 29,
+        "ca": 79
+      },
+      {
+        "id": "real-ernesto-torregrossa",
+        "english": "Ernesto Torregrossa",
+        "name": "托雷格罗萨",
+        "position": "ST",
+        "age": 28,
+        "ca": 76
+      },
+      {
+        "id": "real-antonino-la-gumina",
+        "english": "Antonino La Gumina",
+        "name": "拉古米纳",
+        "position": "ST",
+        "age": 25,
+        "ca": 72
+      }
+    ]
+  },
+  {
+    "id": "i9",
+    "name": "维罗纳",
+    "coach": "暂缺（尤里奇离任）",
+    "cash": 35000000,
+    "budget": 16000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-marco-silvestri",
+        "english": "Marco Silvestri",
+        "name": "西尔维斯特里",
+        "position": "GK",
+        "age": 30,
+        "ca": 81
+      },
+      {
+        "id": "real-ivor-pandur",
+        "english": "Ivor Pandur",
+        "name": "潘杜尔",
+        "position": "GK",
+        "age": 21,
+        "ca": 69
+      },
+      {
+        "id": "real-marco-davide-faraoni",
+        "english": "Marco Davide Faraoni",
+        "name": "法拉奥尼",
+        "position": "RB",
+        "age": 29,
+        "ca": 81
+      },
+      {
+        "id": "real-koray-gunter",
+        "english": "Koray Gunter",
+        "name": "科拉伊·京特尔",
+        "position": "CB",
+        "age": 26,
+        "ca": 78
+      },
+      {
+        "id": "real-giangiacomo-magnani",
+        "english": "Giangiacomo Magnani",
+        "name": "马尼亚尼",
+        "position": "CB",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-federico-ceccherini",
+        "english": "Federico Ceccherini",
+        "name": "切凯里尼",
+        "position": "CB",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-pawel-dawidowicz",
+        "english": "Pawel Dawidowicz",
+        "name": "达维多维奇",
+        "position": "CB",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-matteo-lovato",
+        "english": "Matteo Lovato",
+        "name": "洛瓦托",
+        "position": "CB",
+        "age": 21,
+        "ca": 77
+      },
+      {
+        "id": "real-federico-dimarco",
+        "english": "Federico Dimarco",
+        "name": "迪马尔科",
+        "position": "LB",
+        "age": 23,
+        "ca": 82
+      },
+      {
+        "id": "real-darko-lazovic",
+        "english": "Darko Lazovic",
+        "name": "拉佐维奇",
+        "position": "LW",
+        "age": 30,
+        "ca": 81
+      },
+      {
+        "id": "real-miguel-veloso",
+        "english": "Miguel Veloso",
+        "name": "米格尔·维洛索",
+        "position": "DM",
+        "age": 35,
+        "ca": 79
+      },
+      {
+        "id": "real-ivan-ilic",
+        "english": "Ivan Ilic",
+        "name": "伊万·伊利奇",
+        "position": "CM",
+        "age": 20,
+        "ca": 78
+      },
+      {
+        "id": "real-adrien-tameze",
+        "english": "Adrien Tameze",
+        "name": "塔梅泽",
+        "position": "DM",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-daniel-bessa",
+        "english": "Daniel Bessa",
+        "name": "丹尼尔·贝萨",
+        "position": "CM",
+        "age": 28,
+        "ca": 76
+      },
+      {
+        "id": "real-antonin-barak",
+        "english": "Antonin Barak",
+        "name": "巴拉克",
+        "position": "AM",
+        "age": 26,
+        "ca": 84
+      },
+      {
+        "id": "real-mattia-zaccagni",
+        "english": "Mattia Zaccagni",
+        "name": "扎卡尼",
+        "position": "AM",
+        "age": 25,
+        "ca": 83
+      },
+      {
+        "id": "real-eddie-salcedo",
+        "english": "Eddie Salcedo",
+        "name": "萨尔塞多",
+        "position": "ST",
+        "age": 19,
+        "ca": 73
+      },
+      {
+        "id": "real-kevin-lasagna",
+        "english": "Kevin Lasagna",
+        "name": "拉萨尼亚",
+        "position": "ST",
+        "age": 28,
+        "ca": 78
+      },
+      {
+        "id": "real-nikola-kalinic",
+        "english": "Nikola Kalinic",
+        "name": "卡利尼奇",
+        "position": "ST",
+        "age": 33,
+        "ca": 77
+      },
+      {
+        "id": "real-andrea-favilli",
+        "english": "Andrea Favilli",
+        "name": "法维利",
+        "position": "ST",
+        "age": 24,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "i10",
+    "name": "热那亚",
+    "coach": "巴拉尔迪尼",
+    "cash": 33000000,
+    "budget": 15000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-mattia-perin",
+        "english": "Mattia Perin",
+        "name": "佩林",
+        "position": "GK",
+        "age": 28,
+        "ca": 84
+      },
+      {
+        "id": "real-federico-marchetti",
+        "english": "Federico Marchetti",
+        "name": "马尔凯蒂",
+        "position": "GK",
+        "age": 38,
+        "ca": 72
+      },
+      {
+        "id": "real-cristian-zapata",
+        "english": "Cristian Zapata",
+        "name": "克里斯蒂安·萨帕塔",
+        "position": "CB",
+        "age": 34,
+        "ca": 76
+      },
+      {
+        "id": "real-domenico-criscito",
+        "english": "Domenico Criscito",
+        "name": "克里希托",
+        "position": "CB",
+        "age": 34,
+        "ca": 80
+      },
+      {
+        "id": "real-andrea-masiello",
+        "english": "Andrea Masiello",
+        "name": "马谢洛",
+        "position": "CB",
+        "age": 35,
+        "ca": 76
+      },
+      {
+        "id": "real-ivan-radovanovic",
+        "english": "Ivan Radovanovic",
+        "name": "拉多瓦诺维奇",
+        "position": "CB",
+        "age": 32,
+        "ca": 77
+      },
+      {
+        "id": "real-davide-biraschi",
+        "english": "Davide Biraschi",
+        "name": "比拉斯基",
+        "position": "CB",
+        "age": 26,
+        "ca": 74
+      },
+      {
+        "id": "real-mattia-bani",
+        "english": "Mattia Bani",
+        "name": "马蒂亚·巴尼",
+        "position": "CB",
+        "age": 27,
+        "ca": 76
+      },
+      {
+        "id": "real-paolo-ghiglione",
+        "english": "Paolo Ghiglione",
+        "name": "吉廖内",
+        "position": "RB",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-davide-zappacosta",
+        "english": "Davide Zappacosta",
+        "name": "扎帕科斯塔",
+        "position": "RB",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-lennart-czyborra",
+        "english": "Lennart Czyborra",
+        "name": "齐博拉",
+        "position": "LB",
+        "age": 22,
+        "ca": 73
+      },
+      {
+        "id": "real-milan-badelj",
+        "english": "Milan Badelj",
+        "name": "巴代利",
+        "position": "DM",
+        "age": 32,
+        "ca": 81
+      },
+      {
+        "id": "real-valon-behrami",
+        "english": "Valon Behrami",
+        "name": "贝赫拉米",
+        "position": "CM",
+        "age": 36,
+        "ca": 75
+      },
+      {
+        "id": "real-kevin-strootman",
+        "english": "Kevin Strootman",
+        "name": "斯特罗曼",
+        "position": "CM",
+        "age": 31,
+        "ca": 79
+      },
+      {
+        "id": "real-miha-zajc",
+        "english": "Miha Zajc",
+        "name": "扎伊茨",
+        "position": "AM",
+        "age": 26,
+        "ca": 78
+      },
+      {
+        "id": "real-nicolo-rovella",
+        "english": "Nicolo Rovella",
+        "name": "罗维拉",
+        "position": "CM",
+        "age": 19,
+        "ca": 75
+      },
+      {
+        "id": "real-filippo-melegoni",
+        "english": "Filippo Melegoni",
+        "name": "梅莱戈尼",
+        "position": "CM",
+        "age": 22,
+        "ca": 72
+      },
+      {
+        "id": "real-marko-pjaca",
+        "english": "Marko Pjaca",
+        "name": "皮亚察",
+        "position": "LW",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-eldor-shomurodov",
+        "english": "Eldor Shomurodov",
+        "name": "肖穆罗多夫",
+        "position": "ST",
+        "age": 25,
+        "ca": 80
+      },
+      {
+        "id": "real-gianluca-scamacca",
+        "english": "Gianluca Scamacca",
+        "name": "斯卡马卡",
+        "position": "ST",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-mattia-destro",
+        "english": "Mattia Destro",
+        "name": "德斯特罗",
+        "position": "ST",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-goran-pandev",
+        "english": "Goran Pandev",
+        "name": "潘德夫",
+        "position": "ST",
+        "age": 37,
+        "ca": 78
+      }
+    ]
+  },
+  {
+    "id": "i11",
+    "name": "博洛尼亚",
+    "coach": "米哈伊洛维奇",
+    "cash": 38000000,
+    "budget": 18000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-lukasz-skorupski",
+        "english": "Lukasz Skorupski",
+        "name": "斯科鲁普斯基",
+        "position": "GK",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-federico-ravaglia",
+        "english": "Federico Ravaglia",
+        "name": "拉瓦利亚",
+        "position": "GK",
+        "age": 21,
+        "ca": 68
+      },
+      {
+        "id": "real-danilo-larangeira",
+        "english": "Danilo Larangeira",
+        "name": "达尼洛",
+        "position": "CB",
+        "age": 37,
+        "ca": 75
+      },
+      {
+        "id": "real-takehiro-tomiyasu",
+        "english": "Takehiro Tomiyasu",
+        "name": "富安健洋",
+        "position": "RB",
+        "age": 22,
+        "ca": 82
+      },
+      {
+        "id": "real-adama-soumaoro",
+        "english": "Adama Soumaoro",
+        "name": "苏马奥罗",
+        "position": "CB",
+        "age": 28,
+        "ca": 78
+      },
+      {
+        "id": "real-gary-medel",
+        "english": "Gary Medel",
+        "name": "梅德尔",
+        "position": "DM",
+        "age": 33,
+        "ca": 79
+      },
+      {
+        "id": "real-mitchell-dijks",
+        "english": "Mitchell Dijks",
+        "name": "戴克斯",
+        "position": "LB",
+        "age": 28,
+        "ca": 76
+      },
+      {
+        "id": "real-lorenzo-de-silvestri",
+        "english": "Lorenzo De Silvestri",
+        "name": "德西尔维斯特里",
+        "position": "RB",
+        "age": 33,
+        "ca": 77
+      },
+      {
+        "id": "real-ibrahima-mbaye",
+        "english": "Ibrahima Mbaye",
+        "name": "姆巴耶",
+        "position": "RB",
+        "age": 26,
+        "ca": 74
+      },
+      {
+        "id": "real-jerdy-schouten",
+        "english": "Jerdy Schouten",
+        "name": "斯豪滕",
+        "position": "DM",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-mattias-svanberg",
+        "english": "Mattias Svanberg",
+        "name": "斯万贝里",
+        "position": "CM",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-nicolas-dominguez",
+        "english": "Nicolas Dominguez",
+        "name": "尼古拉斯·多明格斯",
+        "position": "CM",
+        "age": 22,
+        "ca": 79
+      },
+      {
+        "id": "real-andrea-poli",
+        "english": "Andrea Poli",
+        "name": "波利",
+        "position": "CM",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-roberto-soriano",
+        "english": "Roberto Soriano",
+        "name": "索里亚诺",
+        "position": "AM",
+        "age": 30,
+        "ca": 84
+      },
+      {
+        "id": "real-riccardo-orsolini",
+        "english": "Riccardo Orsolini",
+        "name": "奥尔索利尼",
+        "position": "RW",
+        "age": 24,
+        "ca": 82
+      },
+      {
+        "id": "real-musa-barrow",
+        "english": "Musa Barrow",
+        "name": "穆萨·巴罗",
+        "position": "LW",
+        "age": 22,
+        "ca": 81
+      },
+      {
+        "id": "real-nicola-sansone",
+        "english": "Nicola Sansone",
+        "name": "桑索内",
+        "position": "LW",
+        "age": 29,
+        "ca": 78
+      },
+      {
+        "id": "real-andreas-skov-olsen",
+        "english": "Andreas Skov Olsen",
+        "name": "斯科夫·奥尔森",
+        "position": "RW",
+        "age": 21,
+        "ca": 77
+      },
+      {
+        "id": "real-rodrigo-palacio",
+        "english": "Rodrigo Palacio",
+        "name": "帕拉西奥",
+        "position": "ST",
+        "age": 39,
+        "ca": 78
+      },
+      {
+        "id": "real-federico-santander",
+        "english": "Federico Santander",
+        "name": "桑坦德尔",
+        "position": "ST",
+        "age": 29,
+        "ca": 74
+      }
+    ]
+  },
+  {
+    "id": "i12",
+    "name": "佛罗伦萨",
+    "coach": "加图索（5月已宣布接任）",
+    "cash": 57000000,
+    "budget": 26000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-bartlomiej-dragowski",
+        "english": "Bartlomiej Dragowski",
+        "name": "德龙戈夫斯基",
+        "position": "GK",
+        "age": 23,
+        "ca": 82
+      },
+      {
+        "id": "real-pietro-terracciano",
+        "english": "Pietro Terracciano",
+        "name": "泰拉恰诺",
+        "position": "GK",
+        "age": 31,
+        "ca": 73
+      },
+      {
+        "id": "real-nikola-milenkovic",
+        "english": "Nikola Milenkovic",
+        "name": "米伦科维奇",
+        "position": "CB",
+        "age": 23,
+        "ca": 83
+      },
+      {
+        "id": "real-german-pezzella",
+        "english": "German Pezzella",
+        "name": "佩泽拉",
+        "position": "CB",
+        "age": 29,
+        "ca": 82
+      },
+      {
+        "id": "real-lucas-martinez-quarta",
+        "english": "Lucas Martinez Quarta",
+        "name": "马丁内斯·夸尔塔",
+        "position": "CB",
+        "age": 25,
+        "ca": 80
+      },
+      {
+        "id": "real-igor-julio",
+        "english": "Igor Julio",
+        "name": "伊戈尔",
+        "position": "CB",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-lorenzo-venuti",
+        "english": "Lorenzo Venuti",
+        "name": "韦努蒂",
+        "position": "RB",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-martin-caceres",
+        "english": "Martin Caceres",
+        "name": "马丁·卡塞雷斯",
+        "position": "CB",
+        "age": 34,
+        "ca": 77
+      },
+      {
+        "id": "real-cristiano-biraghi",
+        "english": "Cristiano Biraghi",
+        "name": "比拉吉",
+        "position": "LB",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-antonio-barreca",
+        "english": "Antonio Barreca",
+        "name": "巴雷卡",
+        "position": "LB",
+        "age": 26,
+        "ca": 74
+      },
+      {
+        "id": "real-erick-pulgar",
+        "english": "Erick Pulgar",
+        "name": "普尔加",
+        "position": "DM",
+        "age": 27,
+        "ca": 81
+      },
+      {
+        "id": "real-sofyan-amrabat",
+        "english": "Sofyan Amrabat",
+        "name": "索菲扬·阿姆拉巴特",
+        "position": "DM",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-gaetano-castrovilli",
+        "english": "Gaetano Castrovilli",
+        "name": "卡斯特罗维利",
+        "position": "CM",
+        "age": 24,
+        "ca": 83
+      },
+      {
+        "id": "real-giacomo-bonaventura",
+        "english": "Giacomo Bonaventura",
+        "name": "博纳文图拉",
+        "position": "CM",
+        "age": 31,
+        "ca": 82
+      },
+      {
+        "id": "real-borja-valero",
+        "english": "Borja Valero",
+        "name": "巴莱罗",
+        "position": "CM",
+        "age": 36,
+        "ca": 76
+      },
+      {
+        "id": "real-valentin-eysseric",
+        "english": "Valentin Eysseric",
+        "name": "埃塞里克",
+        "position": "AM",
+        "age": 29,
+        "ca": 75
+      },
+      {
+        "id": "real-franck-ribery",
+        "english": "Franck Ribery",
+        "name": "里贝里",
+        "position": "LW",
+        "age": 38,
+        "ca": 83
+      },
+      {
+        "id": "real-jose-callejon",
+        "english": "Jose Callejon",
+        "name": "卡列洪",
+        "position": "RW",
+        "age": 34,
+        "ca": 80
+      },
+      {
+        "id": "real-christian-kouame",
+        "english": "Christian Kouame",
+        "name": "夸梅",
+        "position": "ST",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-dusan-vlahovic",
+        "english": "Dusan Vlahovic",
+        "name": "弗拉霍维奇",
+        "position": "ST",
+        "age": 21,
+        "ca": 87
+      },
+      {
+        "id": "real-aleksandr-kokorin",
+        "english": "Aleksandr Kokorin",
+        "name": "科科林",
+        "position": "ST",
+        "age": 30,
+        "ca": 74
+      }
+    ]
+  },
+  {
+    "id": "i13",
+    "name": "乌迪内斯",
+    "coach": "戈蒂",
+    "cash": 36000000,
+    "budget": 16000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-juan-musso",
+        "english": "Juan Musso",
+        "name": "胡安·穆索",
+        "position": "GK",
+        "age": 27,
+        "ca": 84
+      },
+      {
+        "id": "real-simone-scuffet",
+        "english": "Simone Scuffet",
+        "name": "斯库费特",
+        "position": "GK",
+        "age": 25,
+        "ca": 74
+      },
+      {
+        "id": "real-bram-nuytinck",
+        "english": "Bram Nuytinck",
+        "name": "努伊廷克",
+        "position": "CB",
+        "age": 31,
+        "ca": 80
+      },
+      {
+        "id": "real-rodrigo-becao",
+        "english": "Rodrigo Becao",
+        "name": "贝康",
+        "position": "CB",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-samir-caetano",
+        "english": "Samir Caetano",
+        "name": "萨米尔",
+        "position": "CB",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-sebastien-de-maio",
+        "english": "Sebastien De Maio",
+        "name": "德迈奥",
+        "position": "CB",
+        "age": 34,
+        "ca": 75
+      },
+      {
+        "id": "real-nahuel-molina",
+        "english": "Nahuel Molina",
+        "name": "莫利纳",
+        "position": "RB",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-jens-stryger-larsen",
+        "english": "Jens Stryger Larsen",
+        "name": "斯特里格·拉森",
+        "position": "RB",
+        "age": 30,
+        "ca": 80
+      },
+      {
+        "id": "real-marvin-zeegelaar",
+        "english": "Marvin Zeegelaar",
+        "name": "泽赫拉尔",
+        "position": "LB",
+        "age": 30,
+        "ca": 75
+      },
+      {
+        "id": "real-thomas-ouwejan",
+        "english": "Thomas Ouwejan",
+        "name": "奥维扬",
+        "position": "LB",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-walace",
+        "english": "Walace",
+        "name": "华莱士",
+        "position": "DM",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-tolgay-arslan",
+        "english": "Tolgay Arslan",
+        "name": "阿尔斯兰",
+        "position": "CM",
+        "age": 30,
+        "ca": 78
+      },
+      {
+        "id": "real-jean-victor-makengo",
+        "english": "Jean-Victor Makengo",
+        "name": "马肯戈",
+        "position": "CM",
+        "age": 22,
+        "ca": 76
+      },
+      {
+        "id": "real-mato-jajalo",
+        "english": "Mato Jajalo",
+        "name": "亚亚洛",
+        "position": "DM",
+        "age": 33,
+        "ca": 75
+      },
+      {
+        "id": "real-roberto-pereyra",
+        "english": "Roberto Pereyra",
+        "name": "罗伯托·佩雷拉",
+        "position": "AM",
+        "age": 30,
+        "ca": 84
+      },
+      {
+        "id": "real-rodrigo-de-paul",
+        "english": "Rodrigo De Paul",
+        "name": "德保罗",
+        "position": "CM",
+        "age": 27,
+        "ca": 89
+      },
+      {
+        "id": "real-gerard-deulofeu",
+        "english": "Gerard Deulofeu",
+        "name": "德乌洛费乌",
+        "position": "LW",
+        "age": 27,
+        "ca": 83
+      },
+      {
+        "id": "real-ignacio-pussetto",
+        "english": "Ignacio Pussetto",
+        "name": "普塞托",
+        "position": "RW",
+        "age": 25,
+        "ca": 79
+      },
+      {
+        "id": "real-stefano-okaka",
+        "english": "Stefano Okaka",
+        "name": "奥卡卡",
+        "position": "ST",
+        "age": 31,
+        "ca": 78
+      },
+      {
+        "id": "real-fernando-llorente",
+        "english": "Fernando Llorente",
+        "name": "费尔南多·略伦特",
+        "position": "ST",
+        "age": 36,
+        "ca": 76
+      },
+      {
+        "id": "real-ilija-nestorovski",
+        "english": "Ilija Nestorovski",
+        "name": "内斯托罗夫斯基",
+        "position": "ST",
+        "age": 31,
+        "ca": 75
+      },
+      {
+        "id": "real-jayden-braaf",
+        "english": "Jayden Braaf",
+        "name": "布拉夫",
+        "position": "LW",
+        "age": 18,
+        "ca": 69
+      },
+      {
+        "id": "real-kevin-bonifazi",
+        "english": "Kevin Bonifazi",
+        "name": "博尼法齐",
+        "position": "CB",
+        "age": 25,
+        "ca": 77
+      }
+    ]
+  },
+  {
+    "id": "i14",
+    "name": "斯佩齐亚",
+    "coach": "伊塔利亚诺",
+    "cash": 23000000,
+    "budget": 10000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-ivan-provedel",
+        "english": "Ivan Provedel",
+        "name": "普罗韦德尔",
+        "position": "GK",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-jeroen-zoet",
+        "english": "Jeroen Zoet",
+        "name": "佐特",
+        "position": "GK",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-titas-krapikas",
+        "english": "Titas Krapikas",
+        "name": "克拉皮卡斯",
+        "position": "GK",
+        "age": 22,
+        "ca": 67
+      },
+      {
+        "id": "real-martin-erlic",
+        "english": "Martin Erlic",
+        "name": "埃尔利奇",
+        "position": "CB",
+        "age": 23,
+        "ca": 78
+      },
+      {
+        "id": "real-claudio-terzi",
+        "english": "Claudio Terzi",
+        "name": "泰尔齐",
+        "position": "CB",
+        "age": 36,
+        "ca": 74
+      },
+      {
+        "id": "real-julian-chabot",
+        "english": "Julian Chabot",
+        "name": "沙博特",
+        "position": "CB",
+        "age": 23,
+        "ca": 76
+      },
+      {
+        "id": "real-ardian-ismajli",
+        "english": "Ardian Ismajli",
+        "name": "伊斯迈利",
+        "position": "CB",
+        "age": 24,
+        "ca": 76
+      },
+      {
+        "id": "real-luca-vignali",
+        "english": "Luca Vignali",
+        "name": "维尼亚利",
+        "position": "RB",
+        "age": 25,
+        "ca": 74
+      },
+      {
+        "id": "real-salvador-ferrer",
+        "english": "Salvador Ferrer",
+        "name": "萨尔瓦多·费雷尔",
+        "position": "RB",
+        "age": 23,
+        "ca": 73
+      },
+      {
+        "id": "real-simone-bastoni",
+        "english": "Simone Bastoni",
+        "name": "西蒙尼·巴斯托尼",
+        "position": "LB",
+        "age": 24,
+        "ca": 78
+      },
+      {
+        "id": "real-riccardo-marchizza",
+        "english": "Riccardo Marchizza",
+        "name": "马尔基扎",
+        "position": "LB",
+        "age": 23,
+        "ca": 76
+      },
+      {
+        "id": "real-matteo-ricci",
+        "english": "Matteo Ricci",
+        "name": "马泰奥·里奇",
+        "position": "DM",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-leo-sena",
+        "english": "Leo Sena",
+        "name": "莱奥·塞纳",
+        "position": "DM",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-giulio-maggiore",
+        "english": "Giulio Maggiore",
+        "name": "马焦雷",
+        "position": "CM",
+        "age": 23,
+        "ca": 80
+      },
+      {
+        "id": "real-nahuel-estevez",
+        "english": "Nahuel Estevez",
+        "name": "埃斯特韦斯",
+        "position": "CM",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-tommaso-pobega",
+        "english": "Tommaso Pobega",
+        "name": "波贝加",
+        "position": "CM",
+        "age": 21,
+        "ca": 79
+      },
+      {
+        "id": "real-gennaro-acampora",
+        "english": "Gennaro Acampora",
+        "name": "阿坎波拉",
+        "position": "CM",
+        "age": 27,
+        "ca": 74
+      },
+      {
+        "id": "real-emmanuel-gyasi",
+        "english": "Emmanuel Gyasi",
+        "name": "贾西",
+        "position": "LW",
+        "age": 27,
+        "ca": 79
+      },
+      {
+        "id": "real-daniele-verde",
+        "english": "Daniele Verde",
+        "name": "韦尔德",
+        "position": "RW",
+        "age": 24,
+        "ca": 78
+      },
+      {
+        "id": "real-diego-farias",
+        "english": "Diego Farias",
+        "name": "迭戈·法里亚斯",
+        "position": "LW",
+        "age": 31,
+        "ca": 76
+      },
+      {
+        "id": "real-m-bala-nzola",
+        "english": "M'Bala Nzola",
+        "name": "恩佐拉",
+        "position": "ST",
+        "age": 24,
+        "ca": 81
+      },
+      {
+        "id": "real-roberto-piccoli",
+        "english": "Roberto Piccoli",
+        "name": "皮科利",
+        "position": "ST",
+        "age": 20,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "i15",
+    "name": "卡利亚里",
+    "coach": "森普利奇",
+    "cash": 33000000,
+    "budget": 15000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-alessio-cragno",
+        "english": "Alessio Cragno",
+        "name": "克拉尼奥",
+        "position": "GK",
+        "age": 26,
+        "ca": 83
+      },
+      {
+        "id": "real-guglielmo-vicario",
+        "english": "Guglielmo Vicario",
+        "name": "维卡里奥",
+        "position": "GK",
+        "age": 24,
+        "ca": 77
+      },
+      {
+        "id": "real-simone-aresti",
+        "english": "Simone Aresti",
+        "name": "阿雷斯蒂",
+        "position": "GK",
+        "age": 35,
+        "ca": 68
+      },
+      {
+        "id": "real-diego-godin",
+        "english": "Diego Godin",
+        "name": "戈丁",
+        "position": "CB",
+        "age": 35,
+        "ca": 84
+      },
+      {
+        "id": "real-luca-ceppitelli",
+        "english": "Luca Ceppitelli",
+        "name": "切皮泰利",
+        "position": "CB",
+        "age": 31,
+        "ca": 76
+      },
+      {
+        "id": "real-ragnar-klavan",
+        "english": "Ragnar Klavan",
+        "name": "克拉万",
+        "position": "CB",
+        "age": 35,
+        "ca": 75
+      },
+      {
+        "id": "real-andrea-carboni",
+        "english": "Andrea Carboni",
+        "name": "卡尔博尼",
+        "position": "CB",
+        "age": 20,
+        "ca": 73
+      },
+      {
+        "id": "real-sebastian-walukiewicz",
+        "english": "Sebastian Walukiewicz",
+        "name": "瓦卢凯维奇",
+        "position": "CB",
+        "age": 21,
+        "ca": 76
+      },
+      {
+        "id": "real-gabriele-zappa",
+        "english": "Gabriele Zappa",
+        "name": "扎帕",
+        "position": "RB",
+        "age": 21,
+        "ca": 77
+      },
+      {
+        "id": "real-charalampos-lykogiannis",
+        "english": "Charalampos Lykogiannis",
+        "name": "利科扬尼斯",
+        "position": "LB",
+        "age": 27,
+        "ca": 78
+      },
+      {
+        "id": "real-alessandro-tripaldelli",
+        "english": "Alessandro Tripaldelli",
+        "name": "特里帕尔代利",
+        "position": "LB",
+        "age": 22,
+        "ca": 71
+      },
+      {
+        "id": "real-razvan-marin",
+        "english": "Razvan Marin",
+        "name": "勒兹万·马林",
+        "position": "CM",
+        "age": 25,
+        "ca": 82
+      },
+      {
+        "id": "real-nahitan-nandez",
+        "english": "Nahitan Nandez",
+        "name": "南德斯",
+        "position": "CM",
+        "age": 25,
+        "ca": 83
+      },
+      {
+        "id": "real-radja-nainggolan",
+        "english": "Radja Nainggolan",
+        "name": "纳因戈兰",
+        "position": "CM",
+        "age": 33,
+        "ca": 83
+      },
+      {
+        "id": "real-alessandro-deiola",
+        "english": "Alessandro Deiola",
+        "name": "代奥拉",
+        "position": "CM",
+        "age": 25,
+        "ca": 75
+      },
+      {
+        "id": "real-christian-oliva",
+        "english": "Christian Oliva",
+        "name": "奥利瓦",
+        "position": "DM",
+        "age": 25,
+        "ca": 74
+      },
+      {
+        "id": "real-joao-pedro-galvao",
+        "english": "Joao Pedro Galvao",
+        "name": "若昂·佩德罗",
+        "position": "AM",
+        "age": 29,
+        "ca": 85
+      },
+      {
+        "id": "real-riccardo-sottil",
+        "english": "Riccardo Sottil",
+        "name": "索蒂尔",
+        "position": "LW",
+        "age": 21,
+        "ca": 77
+      },
+      {
+        "id": "real-giovanni-simeone",
+        "english": "Giovanni Simeone",
+        "name": "乔瓦尼·西蒙尼",
+        "position": "ST",
+        "age": 25,
+        "ca": 81
+      },
+      {
+        "id": "real-leonardo-pavoletti",
+        "english": "Leonardo Pavoletti",
+        "name": "帕沃莱蒂",
+        "position": "ST",
+        "age": 32,
+        "ca": 79
+      },
+      {
+        "id": "real-alberto-cerri",
+        "english": "Alberto Cerri",
+        "name": "切里",
+        "position": "ST",
+        "age": 25,
+        "ca": 73
+      },
+      {
+        "id": "real-alfred-duncan",
+        "english": "Alfred Duncan",
+        "name": "邓肯",
+        "position": "CM",
+        "age": 28,
+        "ca": 77
+      }
+    ]
+  },
+  {
+    "id": "i16",
+    "name": "都灵",
+    "coach": "尤里奇",
+    "cash": 40000000,
+    "budget": 19000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-salvatore-sirigu",
+        "english": "Salvatore Sirigu",
+        "name": "西里古",
+        "position": "GK",
+        "age": 34,
+        "ca": 83
+      },
+      {
+        "id": "real-vanja-milinkovic-savic",
+        "english": "Vanja Milinkovic-Savic",
+        "name": "瓦尼亚·米林科维奇-萨维奇",
+        "position": "GK",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-samir-ujkani",
+        "english": "Samir Ujkani",
+        "name": "乌伊卡尼",
+        "position": "GK",
+        "age": 32,
+        "ca": 68
+      },
+      {
+        "id": "real-gleison-bremer",
+        "english": "Gleison Bremer",
+        "name": "布雷默",
+        "position": "CB",
+        "age": 24,
+        "ca": 83
+      },
+      {
+        "id": "real-nicolas-nkoulou",
+        "english": "Nicolas Nkoulou",
+        "name": "恩库卢",
+        "position": "CB",
+        "age": 31,
+        "ca": 80
+      },
+      {
+        "id": "real-armando-izzo",
+        "english": "Armando Izzo",
+        "name": "伊佐",
+        "position": "CB",
+        "age": 29,
+        "ca": 80
+      },
+      {
+        "id": "real-lyanco",
+        "english": "Lyanco",
+        "name": "莱扬科",
+        "position": "CB",
+        "age": 24,
+        "ca": 77
+      },
+      {
+        "id": "real-alessandro-buongiorno",
+        "english": "Alessandro Buongiorno",
+        "name": "布翁焦尔诺",
+        "position": "CB",
+        "age": 21,
+        "ca": 75
+      },
+      {
+        "id": "real-ricardo-rodriguez",
+        "english": "Ricardo Rodriguez",
+        "name": "里卡多·罗德里格斯",
+        "position": "LB",
+        "age": 28,
+        "ca": 81
+      },
+      {
+        "id": "real-cristian-ansaldi",
+        "english": "Cristian Ansaldi",
+        "name": "安萨尔迪",
+        "position": "LB",
+        "age": 34,
+        "ca": 80
+      },
+      {
+        "id": "real-wilfried-singo",
+        "english": "Wilfried Singo",
+        "name": "辛戈",
+        "position": "RB",
+        "age": 20,
+        "ca": 79
+      },
+      {
+        "id": "real-mergim-vojvoda",
+        "english": "Mergim Vojvoda",
+        "name": "沃伊沃达",
+        "position": "RB",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-tomas-rincon",
+        "english": "Tomas Rincon",
+        "name": "林孔",
+        "position": "DM",
+        "age": 33,
+        "ca": 79
+      },
+      {
+        "id": "real-sasa-lukic",
+        "english": "Sasa Lukic",
+        "name": "卢基奇",
+        "position": "CM",
+        "age": 24,
+        "ca": 80
+      },
+      {
+        "id": "real-rolando-mandragora",
+        "english": "Rolando Mandragora",
+        "name": "曼德拉戈拉",
+        "position": "DM",
+        "age": 23,
+        "ca": 81
+      },
+      {
+        "id": "real-daniele-baselli",
+        "english": "Daniele Baselli",
+        "name": "巴塞利",
+        "position": "CM",
+        "age": 29,
+        "ca": 77
+      },
+      {
+        "id": "real-karol-linetty",
+        "english": "Karol Linetty",
+        "name": "利内蒂",
+        "position": "CM",
+        "age": 26,
+        "ca": 79
+      },
+      {
+        "id": "real-simone-verdi",
+        "english": "Simone Verdi",
+        "name": "韦尔迪",
+        "position": "AM",
+        "age": 28,
+        "ca": 79
+      },
+      {
+        "id": "real-amer-gojak",
+        "english": "Amer Gojak",
+        "name": "戈亚克",
+        "position": "AM",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-andrea-belotti",
+        "english": "Andrea Belotti",
+        "name": "贝洛蒂",
+        "position": "ST",
+        "age": 27,
+        "ca": 88
+      },
+      {
+        "id": "real-simone-zaza",
+        "english": "Simone Zaza",
+        "name": "扎扎",
+        "position": "ST",
+        "age": 29,
+        "ca": 79
+      },
+      {
+        "id": "real-federico-bonazzoli",
+        "english": "Federico Bonazzoli",
+        "name": "博纳佐利",
+        "position": "ST",
+        "age": 24,
+        "ca": 75
+      },
+      {
+        "id": "real-antonio-sanabria",
+        "english": "Antonio Sanabria",
+        "name": "萨纳布里亚",
+        "position": "ST",
+        "age": 25,
+        "ca": 80
+      }
+    ]
+  },
+  {
+    "id": "i17",
+    "name": "恩波利",
+    "coach": "迪奥尼西（赛季末主帅）",
+    "cash": 22000000,
+    "budget": 10000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-alberto-brignoli",
+        "english": "Alberto Brignoli",
+        "name": "布里尼奥利",
+        "position": "GK",
+        "age": 29,
+        "ca": 76
+      },
+      {
+        "id": "real-jacopo-furlan",
+        "english": "Jacopo Furlan",
+        "name": "富尔兰",
+        "position": "GK",
+        "age": 28,
+        "ca": 68
+      },
+      {
+        "id": "real-simone-romagnoli",
+        "english": "Simone Romagnoli",
+        "name": "西蒙尼·罗马尼奥利",
+        "position": "CB",
+        "age": 31,
+        "ca": 76
+      },
+      {
+        "id": "real-dimitrios-nikolaou",
+        "english": "Dimitrios Nikolaou",
+        "name": "尼古拉乌",
+        "position": "CB",
+        "age": 22,
+        "ca": 75
+      },
+      {
+        "id": "real-riccardo-fiamozzi",
+        "english": "Riccardo Fiamozzi",
+        "name": "菲亚莫齐",
+        "position": "RB",
+        "age": 28,
+        "ca": 73
+      },
+      {
+        "id": "real-fabiano-parisi",
+        "english": "Fabiano Parisi",
+        "name": "帕里西",
+        "position": "LB",
+        "age": 20,
+        "ca": 76
+      },
+      {
+        "id": "real-mattia-viti",
+        "english": "Mattia Viti",
+        "name": "维蒂",
+        "position": "CB",
+        "age": 19,
+        "ca": 69
+      },
+      {
+        "id": "real-samuele-ricci",
+        "english": "Samuele Ricci",
+        "name": "萨穆埃莱·里奇",
+        "position": "DM",
+        "age": 19,
+        "ca": 79
+      },
+      {
+        "id": "real-leo-stulac",
+        "english": "Leo Stulac",
+        "name": "斯图拉奇",
+        "position": "DM",
+        "age": 26,
+        "ca": 77
+      },
+      {
+        "id": "real-nicolas-haas",
+        "english": "Nicolas Haas",
+        "name": "哈斯",
+        "position": "CM",
+        "age": 25,
+        "ca": 76
+      },
+      {
+        "id": "real-filippo-bandinelli",
+        "english": "Filippo Bandinelli",
+        "name": "班迪内利",
+        "position": "CM",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-szymon-zurkowski",
+        "english": "Szymon Zurkowski",
+        "name": "茹尔科夫斯基",
+        "position": "CM",
+        "age": 23,
+        "ca": 76
+      },
+      {
+        "id": "real-nedim-bajrami",
+        "english": "Nedim Bajrami",
+        "name": "巴伊拉米",
+        "position": "AM",
+        "age": 22,
+        "ca": 80
+      },
+      {
+        "id": "real-andrea-la-mantia",
+        "english": "Andrea La Mantia",
+        "name": "拉曼蒂亚",
+        "position": "ST",
+        "age": 30,
+        "ca": 77
+      },
+      {
+        "id": "real-leonardo-mancuso",
+        "english": "Leonardo Mancuso",
+        "name": "曼库索",
+        "position": "ST",
+        "age": 29,
+        "ca": 81
+      },
+      {
+        "id": "real-stefano-moreo",
+        "english": "Stefano Moreo",
+        "name": "莫雷奥",
+        "position": "ST",
+        "age": 27,
+        "ca": 74
+      },
+      {
+        "id": "real-marco-olivieri",
+        "english": "Marco Olivieri",
+        "name": "奥利维耶里",
+        "position": "ST",
+        "age": 21,
+        "ca": 72
+      },
+      {
+        "id": "real-ryder-matos",
+        "english": "Ryder Matos",
+        "name": "马托斯",
+        "position": "RW",
+        "age": 28,
+        "ca": 75
+      },
+      {
+        "id": "real-kevin-piscopo",
+        "english": "Kevin Piscopo",
+        "name": "皮斯科波",
+        "position": "LW",
+        "age": 23,
+        "ca": 70
+      },
+      {
+        "id": "real-aleksa-terzic",
+        "english": "Aleksa Terzic",
+        "name": "阿莱克萨·泰尔齐奇",
+        "position": "LB",
+        "age": 21,
+        "ca": 73
+      }
+    ]
+  },
+  {
+    "id": "i18",
+    "name": "萨勒尼塔纳",
+    "coach": "卡斯托里",
+    "cash": 18000000,
+    "budget": 8000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-vid-belec",
+        "english": "Vid Belec",
+        "name": "贝莱茨",
+        "position": "GK",
+        "age": 30,
+        "ca": 76
+      },
+      {
+        "id": "real-alessandro-micai",
+        "english": "Alessandro Micai",
+        "name": "米卡伊",
+        "position": "GK",
+        "age": 27,
+        "ca": 72
+      },
+      {
+        "id": "real-guido-guerrieri",
+        "english": "Guido Guerrieri",
+        "name": "圭列里",
+        "position": "GK",
+        "age": 25,
+        "ca": 67
+      },
+      {
+        "id": "real-norbert-gyomber",
+        "english": "Norbert Gyomber",
+        "name": "吉约姆贝尔",
+        "position": "CB",
+        "age": 28,
+        "ca": 77
+      },
+      {
+        "id": "real-ramzi-aya",
+        "english": "Ramzi Aya",
+        "name": "阿亚",
+        "position": "CB",
+        "age": 30,
+        "ca": 74
+      },
+      {
+        "id": "real-valerio-mantovani",
+        "english": "Valerio Mantovani",
+        "name": "曼托瓦尼",
+        "position": "CB",
+        "age": 25,
+        "ca": 73
+      },
+      {
+        "id": "real-luka-bogdan",
+        "english": "Luka Bogdan",
+        "name": "博格丹",
+        "position": "CB",
+        "age": 25,
+        "ca": 75
+      },
+      {
+        "id": "real-paolo-jaroszynski",
+        "english": "Paolo Jaroszynski",
+        "name": "亚罗申斯基",
+        "position": "LB",
+        "age": 26,
+        "ca": 74
+      },
+      {
+        "id": "real-tiago-casasola",
+        "english": "Tiago Casasola",
+        "name": "卡萨索拉",
+        "position": "RB",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-frederic-veseli",
+        "english": "Frederic Veseli",
+        "name": "韦塞利",
+        "position": "CB",
+        "age": 28,
+        "ca": 75
+      },
+      {
+        "id": "real-leonardo-capezzi",
+        "english": "Leonardo Capezzi",
+        "name": "卡佩齐",
+        "position": "CM",
+        "age": 26,
+        "ca": 76
+      },
+      {
+        "id": "real-francesco-di-tacchio",
+        "english": "Francesco Di Tacchio",
+        "name": "迪塔基奥",
+        "position": "DM",
+        "age": 31,
+        "ca": 77
+      },
+      {
+        "id": "real-mamadou-coulibaly",
+        "english": "Mamadou Coulibaly",
+        "name": "马马杜·库利巴利",
+        "position": "CM",
+        "age": 22,
+        "ca": 75
+      },
+      {
+        "id": "real-sofian-kiyine",
+        "english": "Sofian Kiyine",
+        "name": "基伊内",
+        "position": "AM",
+        "age": 23,
+        "ca": 75
+      },
+      {
+        "id": "real-emanuele-cicerelli",
+        "english": "Emanuele Cicerelli",
+        "name": "奇切雷利",
+        "position": "LW",
+        "age": 26,
+        "ca": 74
+      },
+      {
+        "id": "real-andrea-schiavone",
+        "english": "Andrea Schiavone",
+        "name": "斯基亚沃内",
+        "position": "CM",
+        "age": 28,
+        "ca": 74
+      },
+      {
+        "id": "real-gennaro-tutino",
+        "english": "Gennaro Tutino",
+        "name": "图蒂诺",
+        "position": "ST",
+        "age": 24,
+        "ca": 80
+      },
+      {
+        "id": "real-milan-djuric",
+        "english": "Milan Djuric",
+        "name": "米兰·久里奇",
+        "position": "ST",
+        "age": 31,
+        "ca": 77
+      },
+      {
+        "id": "real-cedric-gondo",
+        "english": "Cedric Gondo",
+        "name": "贡多",
+        "position": "ST",
+        "age": 24,
+        "ca": 74
+      },
+      {
+        "id": "real-cristiano-lombardi",
+        "english": "Cristiano Lombardi",
+        "name": "隆巴尔迪",
+        "position": "RW",
+        "age": 25,
+        "ca": 73
+      },
+      {
+        "id": "real-niccolo-giannetti",
+        "english": "Niccolo Giannetti",
+        "name": "詹内蒂",
+        "position": "ST",
+        "age": 30,
+        "ca": 71
+      }
+    ]
+  },
+  {
+    "id": "i19",
+    "name": "威尼斯",
+    "coach": "保罗·扎内蒂",
+    "cash": 19000000,
+    "budget": 9000000,
+    "league": "ITA",
+    "players": [
+      {
+        "id": "real-niki-maenpaa",
+        "english": "Niki Maenpaa",
+        "name": "迈恩帕",
+        "position": "GK",
+        "age": 36,
+        "ca": 74
+      },
+      {
+        "id": "real-luca-lezzerini",
+        "english": "Luca Lezzerini",
+        "name": "莱泽里尼",
+        "position": "GK",
+        "age": 26,
+        "ca": 75
+      },
+      {
+        "id": "real-alberto-pomini",
+        "english": "Alberto Pomini",
+        "name": "波米尼",
+        "position": "GK",
+        "age": 40,
+        "ca": 67
+      },
+      {
+        "id": "real-pietro-ceccaroni",
+        "english": "Pietro Ceccaroni",
+        "name": "切卡罗尼",
+        "position": "CB",
+        "age": 25,
+        "ca": 78
+      },
+      {
+        "id": "real-marco-modolo",
+        "english": "Marco Modolo",
+        "name": "莫多洛",
+        "position": "CB",
+        "age": 32,
+        "ca": 75
+      },
+      {
+        "id": "real-michael-svoboda",
+        "english": "Michael Svoboda",
+        "name": "斯沃博达",
+        "position": "CB",
+        "age": 22,
+        "ca": 75
+      },
+      {
+        "id": "real-cristian-molinaro",
+        "english": "Cristian Molinaro",
+        "name": "莫利纳罗",
+        "position": "LB",
+        "age": 37,
+        "ca": 73
+      },
+      {
+        "id": "real-pasquale-mazzocchi",
+        "english": "Pasquale Mazzocchi",
+        "name": "马佐基",
+        "position": "RB",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-gian-filippo-felicioli",
+        "english": "Gian Filippo Felicioli",
+        "name": "费利乔利",
+        "position": "LB",
+        "age": 23,
+        "ca": 73
+      },
+      {
+        "id": "real-antonio-junior-vacca",
+        "english": "Antonio Junior Vacca",
+        "name": "瓦卡",
+        "position": "DM",
+        "age": 31,
+        "ca": 76
+      },
+      {
+        "id": "real-luca-fiordilino",
+        "english": "Luca Fiordilino",
+        "name": "菲奥迪利诺",
+        "position": "CM",
+        "age": 24,
+        "ca": 78
+      },
+      {
+        "id": "real-youssef-maleh",
+        "english": "Youssef Maleh",
+        "name": "马莱赫",
+        "position": "CM",
+        "age": 22,
+        "ca": 78
+      },
+      {
+        "id": "real-domen-crnigoj",
+        "english": "Domen Crnigoj",
+        "name": "茨尔尼戈伊",
+        "position": "CM",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-jacopo-dezi",
+        "english": "Jacopo Dezi",
+        "name": "德齐",
+        "position": "CM",
+        "age": 29,
+        "ca": 75
+      },
+      {
+        "id": "real-mattia-aramu",
+        "english": "Mattia Aramu",
+        "name": "阿拉穆",
+        "position": "AM",
+        "age": 26,
+        "ca": 80
+      },
+      {
+        "id": "real-dennis-johnsen",
+        "english": "Dennis Johnsen",
+        "name": "约翰森",
+        "position": "LW",
+        "age": 23,
+        "ca": 77
+      },
+      {
+        "id": "real-francesco-di-mariano",
+        "english": "Francesco Di Mariano",
+        "name": "迪马里亚诺",
+        "position": "LW",
+        "age": 25,
+        "ca": 77
+      },
+      {
+        "id": "real-francesco-forte",
+        "english": "Francesco Forte",
+        "name": "福尔特",
+        "position": "ST",
+        "age": 28,
+        "ca": 80
+      },
+      {
+        "id": "real-riccardo-bocalon",
+        "english": "Riccardo Bocalon",
+        "name": "博卡隆",
+        "position": "ST",
+        "age": 32,
+        "ca": 73
+      },
+      {
+        "id": "real-harvey-st-clair",
+        "english": "Harvey St Clair",
+        "name": "圣克莱尔",
+        "position": "RW",
+        "age": 22,
+        "ca": 70
+      }
+    ]
   }
 ];

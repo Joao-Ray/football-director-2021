@@ -190,6 +190,86 @@ export const roster2021 = [
         "position": "AM",
         "age": 33,
         "ca": 76
+      },
+      {
+        "id": "real-shola-shoretire",
+        "english": "Shola Shoretire",
+        "name": "肖泰尔",
+        "position": "AM",
+        "age": 17,
+        "ca": 65
+      },
+      {
+        "id": "real-hannibal-mejbri",
+        "english": "Hannibal Mejbri",
+        "name": "汉尼拔·梅布里",
+        "position": "CM",
+        "age": 18,
+        "ca": 67
+      },
+      {
+        "id": "real-anthony-elanga",
+        "english": "Anthony Elanga",
+        "name": "埃兰加",
+        "position": "LW",
+        "age": 19,
+        "ca": 69
+      },
+      {
+        "id": "real-teden-mengi",
+        "english": "Teden Mengi",
+        "name": "门吉",
+        "position": "CB",
+        "age": 19,
+        "ca": 67
+      },
+      {
+        "id": "real-ethan-laird",
+        "english": "Ethan Laird",
+        "name": "莱尔德",
+        "position": "RB",
+        "age": 19,
+        "ca": 68
+      },
+      {
+        "id": "real-james-garner",
+        "english": "James Garner",
+        "name": "詹姆斯·加纳",
+        "position": "CM",
+        "age": 20,
+        "ca": 73
+      },
+      {
+        "id": "real-dylan-levitt",
+        "english": "Dylan Levitt",
+        "name": "莱维特",
+        "position": "CM",
+        "age": 20,
+        "ca": 67
+      },
+      {
+        "id": "real-matej-kovar",
+        "english": "Matej Kovar",
+        "name": "科瓦尔",
+        "position": "GK",
+        "age": 21,
+        "ca": 66
+      },
+      {
+        "id": "real-joe-hugill",
+        "english": "Joe Hugill",
+        "name": "休吉尔",
+        "position": "ST",
+        "age": 17,
+        "ca": 62
+      },
+      {
+        "id": "real-charlie-mcneill",
+        "english": "Charlie McNeill",
+        "name": "麦克尼尔",
+        "position": "ST",
+        "age": 17,
+        "ca": 62
       }
     ],
     "league": "ENG"
@@ -408,6 +488,62 @@ export const roster2021 = [
         "position": "ST",
         "age": 26,
         "ca": 75
+      },
+      {
+        "id": "real-kaide-gordon",
+        "english": "Kaide Gordon",
+        "name": "凯德·戈登",
+        "position": "RW",
+        "age": 16,
+        "ca": 61
+      },
+      {
+        "id": "real-tyler-morton",
+        "english": "Tyler Morton",
+        "name": "莫顿",
+        "position": "CM",
+        "age": 18,
+        "ca": 65
+      },
+      {
+        "id": "real-owen-beck",
+        "english": "Owen Beck",
+        "name": "欧文·贝克",
+        "position": "LB",
+        "age": 18,
+        "ca": 64
+      },
+      {
+        "id": "real-conor-bradley",
+        "english": "Conor Bradley",
+        "name": "康纳·布拉德利",
+        "position": "RB",
+        "age": 17,
+        "ca": 64
+      },
+      {
+        "id": "real-leighton-clarkson",
+        "english": "Leighton Clarkson",
+        "name": "克拉克森",
+        "position": "CM",
+        "age": 19,
+        "ca": 68
+      },
+      {
+        "id": "real-jake-cain",
+        "english": "Jake Cain",
+        "name": "杰克·凯恩",
+        "position": "CM",
+        "age": 19,
+        "ca": 65
+      },
+      {
+        "id": "real-paul-glatzel",
+        "english": "Paul Glatzel",
+        "name": "格拉策尔",
+        "position": "ST",
+        "age": 20,
+        "ca": 64
       }
     ],
     "league": "ENG"
@@ -602,6 +738,62 @@ export const roster2021 = [
         "position": "ST",
         "age": 18,
         "ca": 63
+      },
+      {
+        "id": "real-james-mcatee",
+        "english": "James McAtee",
+        "name": "麦卡蒂",
+        "position": "AM",
+        "age": 18,
+        "ca": 66
+      },
+      {
+        "id": "real-romeo-lavia",
+        "english": "Romeo Lavia",
+        "name": "拉维亚",
+        "position": "DM",
+        "age": 17,
+        "ca": 66
+      },
+      {
+        "id": "real-samuel-edozie",
+        "english": "Samuel Edozie",
+        "name": "埃多齐",
+        "position": "LW",
+        "age": 18,
+        "ca": 65
+      },
+      {
+        "id": "real-josh-wilson-esbrand",
+        "english": "Josh Wilson-Esbrand",
+        "name": "威尔逊-埃斯布兰德",
+        "position": "LB",
+        "age": 18,
+        "ca": 64
+      },
+      {
+        "id": "real-luke-mbete",
+        "english": "Luke Mbete",
+        "name": "姆贝特",
+        "position": "CB",
+        "age": 17,
+        "ca": 64
+      },
+      {
+        "id": "real-taylor-harwood-bellis",
+        "english": "Taylor Harwood-Bellis",
+        "name": "哈伍德-贝利斯",
+        "position": "CB",
+        "age": 19,
+        "ca": 72
+      },
+      {
+        "id": "real-tommy-doyle",
+        "english": "Tommy Doyle",
+        "name": "汤米·多伊尔",
+        "position": "CM",
+        "age": 19,
+        "ca": 71
       }
     ],
     "league": "ENG"
@@ -796,6 +988,70 @@ export const roster2021 = [
         "position": "ST",
         "age": 34,
         "ca": 80
+      },
+      {
+        "id": "real-tino-anjorin",
+        "english": "Tino Anjorin",
+        "name": "安乔林",
+        "position": "AM",
+        "age": 19,
+        "ca": 70
+      },
+      {
+        "id": "real-lewis-bate",
+        "english": "Lewis Bate",
+        "name": "刘易斯·贝特",
+        "position": "CM",
+        "age": 18,
+        "ca": 66
+      },
+      {
+        "id": "real-harvey-vale",
+        "english": "Harvey Vale",
+        "name": "哈维·韦尔",
+        "position": "AM",
+        "age": 17,
+        "ca": 65
+      },
+      {
+        "id": "real-jude-soonsup-bell",
+        "english": "Jude Soonsup-Bell",
+        "name": "孙苏普-贝尔",
+        "position": "ST",
+        "age": 17,
+        "ca": 63
+      },
+      {
+        "id": "real-tino-livramento",
+        "english": "Tino Livramento",
+        "name": "利夫拉门托",
+        "position": "RB",
+        "age": 18,
+        "ca": 70
+      },
+      {
+        "id": "real-lewis-hall",
+        "english": "Lewis Hall",
+        "name": "刘易斯·霍尔",
+        "position": "LB",
+        "age": 16,
+        "ca": 62
+      },
+      {
+        "id": "real-armando-broja",
+        "english": "Armando Broja",
+        "name": "布罗亚",
+        "position": "ST",
+        "age": 19,
+        "ca": 75
+      },
+      {
+        "id": "real-conor-gallagher",
+        "english": "Conor Gallagher",
+        "name": "加拉格尔",
+        "position": "CM",
+        "age": 21,
+        "ca": 79
       }
     ],
     "league": "ENG"
@@ -980,6 +1236,54 @@ export const roster2021 = [
         "english": "Folarin Balogun",
         "name": "巴洛贡",
         "position": "ST",
+        "age": 19,
+        "ca": 65
+      },
+      {
+        "id": "real-charlie-patino",
+        "english": "Charlie Patino",
+        "name": "帕蒂诺",
+        "position": "CM",
+        "age": 17,
+        "ca": 65
+      },
+      {
+        "id": "real-miguel-azeez",
+        "english": "Miguel Azeez",
+        "name": "阿齐兹",
+        "position": "CM",
+        "age": 18,
+        "ca": 66
+      },
+      {
+        "id": "real-marcelo-flores",
+        "english": "Marcelo Flores",
+        "name": "马塞洛·弗洛雷斯",
+        "position": "AM",
+        "age": 17,
+        "ca": 63
+      },
+      {
+        "id": "real-omari-hutchinson",
+        "english": "Omari Hutchinson",
+        "name": "哈钦森",
+        "position": "RW",
+        "age": 17,
+        "ca": 64
+      },
+      {
+        "id": "real-brooke-norton-cuffy",
+        "english": "Brooke Norton-Cuffy",
+        "name": "诺顿-卡菲",
+        "position": "RB",
+        "age": 17,
+        "ca": 63
+      },
+      {
+        "id": "real-arthur-okonkwo",
+        "english": "Arthur Okonkwo",
+        "name": "奥孔科沃",
+        "position": "GK",
         "age": 19,
         "ca": 65
       }
@@ -1184,6 +1488,38 @@ export const roster2021 = [
         "position": "DM",
         "age": 20,
         "ca": 76
+      },
+      {
+        "id": "real-alfie-devine",
+        "english": "Alfie Devine",
+        "name": "迪瓦恩",
+        "position": "CM",
+        "age": 16,
+        "ca": 63
+      },
+      {
+        "id": "real-harvey-white",
+        "english": "Harvey White",
+        "name": "哈维·怀特",
+        "position": "CM",
+        "age": 19,
+        "ca": 67
+      },
+      {
+        "id": "real-dennis-cirkin",
+        "english": "Dennis Cirkin",
+        "name": "瑟金",
+        "position": "LB",
+        "age": 19,
+        "ca": 67
+      },
+      {
+        "id": "real-jamie-bowden",
+        "english": "Jamie Bowden",
+        "name": "鲍登",
+        "position": "CM",
+        "age": 19,
+        "ca": 64
       }
     ],
     "league": "ENG"
@@ -3919,6 +4255,46 @@ export const roster2021 = [
         "position": "LB",
         "age": 19,
         "ca": 68
+      },
+      {
+        "id": "real-antonio-blanco",
+        "english": "Antonio Blanco",
+        "name": "安东尼奥·布兰科",
+        "position": "DM",
+        "age": 20,
+        "ca": 73
+      },
+      {
+        "id": "real-sergio-arribas",
+        "english": "Sergio Arribas",
+        "name": "阿里瓦斯",
+        "position": "AM",
+        "age": 19,
+        "ca": 70
+      },
+      {
+        "id": "real-marvin-park",
+        "english": "Marvin Park",
+        "name": "马尔文·帕克",
+        "position": "RW",
+        "age": 20,
+        "ca": 69
+      },
+      {
+        "id": "real-peter-federico",
+        "english": "Peter Federico",
+        "name": "彼得·费德里科",
+        "position": "RW",
+        "age": 18,
+        "ca": 65
+      },
+      {
+        "id": "real-rafa-marin",
+        "english": "Rafa Marin",
+        "name": "拉法·马林",
+        "position": "CB",
+        "age": 19,
+        "ca": 66
       }
     ]
   },
@@ -4121,6 +4497,54 @@ export const roster2021 = [
         "position": "RW",
         "age": 21,
         "ca": 75
+      },
+      {
+        "id": "real-alejandro-balde",
+        "english": "Alejandro Balde",
+        "name": "巴尔德",
+        "position": "LB",
+        "age": 17,
+        "ca": 67
+      },
+      {
+        "id": "real-gavi",
+        "english": "Gavi",
+        "name": "加维",
+        "position": "CM",
+        "age": 16,
+        "ca": 69
+      },
+      {
+        "id": "real-nico-gonzalez",
+        "english": "Nico Gonzalez",
+        "name": "尼科·冈萨雷斯",
+        "position": "CM",
+        "age": 19,
+        "ca": 72
+      },
+      {
+        "id": "real-ilias-akhomach",
+        "english": "Ilias Akhomach",
+        "name": "伊利亚斯·阿霍马奇",
+        "position": "RW",
+        "age": 17,
+        "ca": 65
+      },
+      {
+        "id": "real-arnau-tenas",
+        "english": "Arnau Tenas",
+        "name": "阿尔瑙·特纳斯",
+        "position": "GK",
+        "age": 20,
+        "ca": 69
+      },
+      {
+        "id": "real-alex-collado",
+        "english": "Alex Collado",
+        "name": "科利亚多",
+        "position": "RW",
+        "age": 22,
+        "ca": 73
       }
     ]
   },
@@ -4299,6 +4723,30 @@ export const roster2021 = [
         "position": "ST",
         "age": 24,
         "ca": 79
+      },
+      {
+        "id": "real-giuliano-simeone",
+        "english": "Giuliano Simeone",
+        "name": "朱利亚诺·西蒙尼",
+        "position": "ST",
+        "age": 18,
+        "ca": 65
+      },
+      {
+        "id": "real-javi-serrano",
+        "english": "Javi Serrano",
+        "name": "哈维·塞拉诺",
+        "position": "DM",
+        "age": 18,
+        "ca": 65
+      },
+      {
+        "id": "real-carlos-martin",
+        "english": "Carlos Martin",
+        "name": "卡洛斯·马丁",
+        "position": "ST",
+        "age": 19,
+        "ca": 65
       }
     ]
   },
@@ -7439,6 +7887,46 @@ export const roster2021 = [
         "position": "ST",
         "age": 32,
         "ca": 77
+      },
+      {
+        "id": "real-paul-wanner",
+        "english": "Paul Wanner",
+        "name": "保罗·万纳",
+        "position": "AM",
+        "age": 15,
+        "ca": 59
+      },
+      {
+        "id": "real-gabriel-vidovic",
+        "english": "Gabriel Vidovic",
+        "name": "维多维奇",
+        "position": "AM",
+        "age": 17,
+        "ca": 64
+      },
+      {
+        "id": "real-malik-tillman",
+        "english": "Malik Tillman",
+        "name": "马利克·蒂尔曼",
+        "position": "AM",
+        "age": 19,
+        "ca": 69
+      },
+      {
+        "id": "real-bright-arrey-mbi",
+        "english": "Bright Arrey-Mbi",
+        "name": "阿雷-姆比",
+        "position": "CB",
+        "age": 18,
+        "ca": 67
+      },
+      {
+        "id": "real-christopher-scott",
+        "english": "Christopher Scott",
+        "name": "克里斯托弗·斯科特",
+        "position": "AM",
+        "age": 18,
+        "ca": 67
       }
     ]
   },
@@ -7641,6 +8129,30 @@ export const roster2021 = [
         "position": "AM",
         "age": 19,
         "ca": 71
+      },
+      {
+        "id": "real-ansgar-knauff",
+        "english": "Ansgar Knauff",
+        "name": "克瑙夫",
+        "position": "RW",
+        "age": 19,
+        "ca": 72
+      },
+      {
+        "id": "real-nnamdi-collins",
+        "english": "Nnamdi Collins",
+        "name": "科林斯",
+        "position": "CB",
+        "age": 17,
+        "ca": 64
+      },
+      {
+        "id": "real-g-ktan-g-rp-z",
+        "english": "Göktan Gürpüz",
+        "name": "居尔普兹",
+        "position": "CM",
+        "age": 18,
+        "ca": 64
       }
     ]
   },
@@ -10691,6 +11203,38 @@ export const roster2021 = [
         "position": "ST",
         "age": 22,
         "ca": 73
+      },
+      {
+        "id": "real-cesare-casadei",
+        "english": "Cesare Casadei",
+        "name": "卡萨代伊",
+        "position": "CM",
+        "age": 18,
+        "ca": 66
+      },
+      {
+        "id": "real-giovanni-fabbian",
+        "english": "Giovanni Fabbian",
+        "name": "法比安",
+        "position": "CM",
+        "age": 18,
+        "ca": 64
+      },
+      {
+        "id": "real-martin-satriano",
+        "english": "Martin Satriano",
+        "name": "萨特里亚诺",
+        "position": "ST",
+        "age": 20,
+        "ca": 70
+      },
+      {
+        "id": "real-lorenzo-pirola",
+        "english": "Lorenzo Pirola",
+        "name": "皮罗拉",
+        "position": "CB",
+        "age": 19,
+        "ca": 71
       }
     ]
   },
@@ -10885,6 +11429,38 @@ export const roster2021 = [
         "position": "ST",
         "age": 35,
         "ca": 76
+      },
+      {
+        "id": "real-daniel-maldini",
+        "english": "Daniel Maldini",
+        "name": "丹尼尔·马尔蒂尼",
+        "position": "AM",
+        "age": 19,
+        "ca": 70
+      },
+      {
+        "id": "real-lorenzo-colombo",
+        "english": "Lorenzo Colombo",
+        "name": "科隆博",
+        "position": "ST",
+        "age": 19,
+        "ca": 70
+      },
+      {
+        "id": "real-marco-nasti",
+        "english": "Marco Nasti",
+        "name": "纳斯蒂",
+        "position": "ST",
+        "age": 17,
+        "ca": 63
+      },
+      {
+        "id": "real-gabriele-bellodi",
+        "english": "Gabriele Bellodi",
+        "name": "贝洛迪",
+        "position": "CB",
+        "age": 20,
+        "ca": 66
       }
     ]
   },
@@ -11265,6 +11841,46 @@ export const roster2021 = [
         "position": "CB",
         "age": 19,
         "ca": 67
+      },
+      {
+        "id": "real-nicolo-fagioli",
+        "english": "Nicolo Fagioli",
+        "name": "法焦利",
+        "position": "CM",
+        "age": 20,
+        "ca": 72
+      },
+      {
+        "id": "real-fabio-miretti",
+        "english": "Fabio Miretti",
+        "name": "米雷蒂",
+        "position": "CM",
+        "age": 17,
+        "ca": 66
+      },
+      {
+        "id": "real-matias-soule",
+        "english": "Matias Soule",
+        "name": "苏莱",
+        "position": "RW",
+        "age": 18,
+        "ca": 67
+      },
+      {
+        "id": "real-koni-de-winter",
+        "english": "Koni De Winter",
+        "name": "德温特",
+        "position": "CB",
+        "age": 18,
+        "ca": 66
+      },
+      {
+        "id": "real-marley-ake",
+        "english": "Marley Ake",
+        "name": "马利·阿克",
+        "position": "LW",
+        "age": 20,
+        "ca": 69
       }
     ]
   },
@@ -14387,6 +15003,54 @@ export const roster2021 = [
         "position": "RW",
         "age": 29,
         "ca": 83
+      },
+      {
+        "id": "real-xavi-simons",
+        "english": "Xavi Simons",
+        "name": "哈维·西蒙斯",
+        "position": "AM",
+        "age": 18,
+        "ca": 70
+      },
+      {
+        "id": "real-edouard-michut",
+        "english": "Edouard Michut",
+        "name": "米许",
+        "position": "CM",
+        "age": 18,
+        "ca": 67
+      },
+      {
+        "id": "real-ismael-gharbi",
+        "english": "Ismael Gharbi",
+        "name": "加尔比",
+        "position": "AM",
+        "age": 17,
+        "ca": 65
+      },
+      {
+        "id": "real-el-chadaille-bitshiabu",
+        "english": "El Chadaille Bitshiabu",
+        "name": "比夏布",
+        "position": "CB",
+        "age": 16,
+        "ca": 63
+      },
+      {
+        "id": "real-warren-zaire-emery",
+        "english": "Warren Zaire-Emery",
+        "name": "扎伊尔-埃梅里",
+        "position": "CM",
+        "age": 15,
+        "ca": 60
+      },
+      {
+        "id": "real-djeidi-gassama",
+        "english": "Djeidi Gassama",
+        "name": "加萨马",
+        "position": "LW",
+        "age": 17,
+        "ca": 64
       }
     ]
   },
@@ -14905,6 +15569,30 @@ export const roster2021 = [
         "position": "ST",
         "age": 32,
         "ca": 79
+      },
+      {
+        "id": "real-malo-gusto",
+        "english": "Malo Gusto",
+        "name": "马洛·古斯托",
+        "position": "RB",
+        "age": 18,
+        "ca": 69
+      },
+      {
+        "id": "real-florent-da-silva",
+        "english": "Florent Da Silva",
+        "name": "弗洛朗·达席尔瓦",
+        "position": "CM",
+        "age": 18,
+        "ca": 65
+      },
+      {
+        "id": "real-bradley-barcola",
+        "english": "Bradley Barcola",
+        "name": "巴尔科拉",
+        "position": "RW",
+        "age": 18,
+        "ca": 67
       }
     ]
   },
@@ -15253,6 +15941,30 @@ export const roster2021 = [
         "position": "ST",
         "age": 27,
         "ca": 77
+      },
+      {
+        "id": "real-mathys-tel",
+        "english": "Mathys Tel",
+        "name": "马蒂斯·特尔",
+        "position": "ST",
+        "age": 16,
+        "ca": 64
+      },
+      {
+        "id": "real-lesley-ugochukwu",
+        "english": "Lesley Ugochukwu",
+        "name": "乌戈舒库",
+        "position": "DM",
+        "age": 17,
+        "ca": 68
+      },
+      {
+        "id": "real-matthis-abline",
+        "english": "Matthis Abline",
+        "name": "阿布林",
+        "position": "ST",
+        "age": 18,
+        "ca": 67
       }
     ]
   },
